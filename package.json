@@ -1,0 +1,13 @@
+{
+  "name": "oui-chef",
+  "version": "0.5.0",
+  "private": true,
+  "description": "Recipes from what you already have.",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check-recipes.mjs",
+    "test": "node --test tests/*.test.mjs && node scripts/check-recipes.mjs",
+    "serve": "python3 -m http.server 8000 --directory web"
+  },
+  "engines": { "node": ">=20" }
+}

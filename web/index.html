@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oui Chef!</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Kaushan+Script&display=swap" rel="stylesheet">
+<meta name="description" content="Tell Oui Chef! what's in your kitchen and see recipes you can make now.">
+<meta name="theme-color" content="#2F5A1E">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<header>
+  <h1 class="logo">Oui Chef<span>!</span></h1>
+  <p>Don't know what to eat? Tell us what's in your kitchen.</p>
+  <span class="proto-tag" id="proto-count">Prototype</span>
+</header>
+
+<main>
+  <h2 class="hero" id="hero" aria-live="polite">Dinner's<br><em>already here.</em></h2>
+  <section class="panel" aria-labelledby="pantry-h">
+    <h2 id="pantry-h">What do you have?</h2>
+    <form class="add-row" id="add-form">
+      <label for="ing-input" class="label" style="position:absolute;left:-9999px">Add an ingredient</label>
+      <input id="ing-input" list="ing-names" placeholder="e.g. eggs, leftover rice, scallions" autocomplete="off">
+      <datalist id="ing-names"></datalist>
+      <button class="btn" type="submit">Add</button>
+    </form>
+    <div class="chips" id="chips"></div>
+    <div id="notices"></div>
+    <div>
+      <div class="label">Try a sample kitchen</div>
+      <div class="samples" id="samples"></div>
+    </div>
+    <p class="staples">We assume you have salt, pepper and cooking oil.</p>
+
+    <div>
+      <div class="label">Diet</div>
+      <div class="toggles" id="diet"></div>
+    </div>
+    <div>
+      <div class="label">Time</div>
+      <div class="toggles" id="time"></div>
+    </div>
+    <div>
+      <div class="label">Kitchen gear <span style="text-transform:none;letter-spacing:0;font-weight:400">· tap what you have</span></div>
+      <div class="toggles" id="gear"></div>
+    </div>
+    <div>
+      <div class="label">Avoid</div>
+      <div class="toggles" id="avoid"></div>
+    </div>
+  </section>
+
+  <section class="results" aria-live="polite">
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tab-results" aria-selected="true">Recipes <span class="badge" id="ready-count"></span></button>
+      <button role="tab" id="tab-favs" aria-selected="false">Saved <span id="fav-count"></span></button>
+    </div>
+    <div id="view"></div>
+  </section>
+</main>
+
+<footer>
+  Allergen and diet labels are generated from ingredient data and may not reflect specific brands. Always check product labels if you have a food allergy. Every recipe is checked against published versions. Recipes marked "Test-cooked" were also cooked as written by us; the rest have not been test-cooked yet.
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title"></aside>
+
+</body>
+</html>
