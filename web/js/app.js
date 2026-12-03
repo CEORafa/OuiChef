@@ -380,3 +380,7 @@ account.onChange(async (event) => {
   else if (event === "SIGNED_IN" && account.user()?.id !== loadedUid) { closeGate(); await applyMode(); }
 });
 
+// Installable app: register the service worker (skipped on localhost so development always sees fresh files).
+if ("serviceWorker" in navigator && !/^(localhost|127\.0\.0\.1)$/.test(location.hostname)) {
+  navigator.serviceWorker.register("sw.js").catch((e) => console.warn("Service worker not registered:", e.message));
+}

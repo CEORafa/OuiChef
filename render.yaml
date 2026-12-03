@@ -1,0 +1,15 @@
+# Render Blueprint: deploys the web app as a free static site.
+# No build step; Render serves the web/ folder as-is.
+services:
+  - type: web
+    name: ouichef
+    runtime: static
+    buildCommand: echo "no build step"
+    staticPublishPath: ./web
+    headers:
+      - path: /sw.js
+        name: Cache-Control
+        value: no-cache
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
