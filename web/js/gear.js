@@ -12,6 +12,8 @@ export const EQUIPMENT_NEEDS = {
   "large skillet or saucepan": [["skillet", "pot"]], "saucepan or skillet": [["skillet", "pot"]], "large pot or deep skillet with lid": [["pot", "skillet"]],
   "sheet pan": [["sheet_pan"]], "baking sheet": [["sheet_pan"]], "baking dish": [["baking_dish"]], "9x13 baking dish": [["baking_dish"]],
   "12-cup muffin pan": [["muffin_pan"]], "blender": [["blender"]], "blender or immersion blender": [["blender"]],
+  "food processor or blender": [["blender"]], "microwave": [["microwave"]], "air fryer": [["air_fryer"]],
 };
 export const BASICS = ["meat thermometer", "spatula", "whisk", "mixing bowl", "mixing bowls", "parchment paper", "tongs", "bowl of ice water", "rubber spatula",
-  "jar or bowl with lid", "shallow dish", "slotted spoon", "immersion blender or potato masher", "potato masher or fork", "potato masher", "sturdy metal spatula", "fork"];
+  "jar or bowl with lid", "shallow dish", "slotted spoon", "immersion blender or potato masher", "potato masher or fork", "potato masher", "sturdy metal spatula", "fork",
+  "microwave-safe mug", "microwave-safe bowl", "microwave-safe plate", "toaster", "electric mixer or wooden spoon", "aluminum foil", "cooling rack"];

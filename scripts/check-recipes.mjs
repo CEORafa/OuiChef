@@ -4,21 +4,18 @@
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { EQUIPMENT_NEEDS, BASICS } from "../web/js/gear.js";
+import { CERTIFIED_FORMS, deriveTags } from "./lib/tags.mjs";
 
 const DATA = fileURLToPath(new URL("../web/data/recipes.json", import.meta.url));
 const seed = JSON.parse(readFileSync(DATA, "utf8"));
 const ING = Object.fromEntries(seed.ingredients.map((i) => [i.id, i]));
 
-// Ingredients that are safe only in a certified form (Step 11). Flagged by default;
-// a recipe lifts the flag only by writing the exact label in that ingredient's prep text.
-export const CERTIFIED_FORMS = {
-  rolled_oats: { label: "certified gluten-free", lifts: { gluten: true, allergens: [] } },
-  soy_sauce: { label: "certified gluten-free", lifts: { gluten: true, allergens: ["wheat"] } },
-  chicken_broth: { label: "certified gluten-free", lifts: { gluten: true, allergens: [] } },
-};
-
 const MAX_ACTIVE_MIN = 60;
-const SAFE_TEMPS = { chicken_thighs: "165 F", chicken_breast: "165 F", ground_beef: "160 F" };
+const SAFE_TEMPS = { chicken_thighs: "165 F", chicken_breast: "165 F", ground_beef: "160 F", salmon: "145 F" };
+// Shellfish has no thermometer target; FoodSafety.gov says cook until pearly and opaque.
+const DONENESS_TEXT = { shrimp: "pearly and opaque" };
+// Recipes added from this date on must name the one reference whose amounts were matched (Step 9 standard, enforced from Step 21).
+const AMOUNTS_RULE_FROM = "2026-12-03";
 const RICE = ["white_rice"];
 const SOFT_EGG_WORDS = /\b(soft|runny|glossy|underset|jammy)\b/i;
 const USDA_EGG_NOTE = "USDA advises cooking eggs until the yolk and white are firm";
@@ -28,31 +25,6 @@ const TSP = { tsp: 1, tbsp: 3, pinch: 1 / 16 };
 let passed = 0;
 const failures = [];
 const check = (ok, where, what) => { if (ok) passed++; else failures.push(`${where}: ${what}`); };
-
-// Derive diet and allergen tags from the ingredient table, by rule (Step 2, Step 11).
-export function deriveTags(recipe) {
-  const allergens = new Set();
-  const optionalAdds = new Set();
-  let vegetarian = true, vegan = true, glutenFree = true;
-  for (const ri of recipe.ingredients) {
-    const ing = ING[ri.ingredient_id];
-    if (!ing) continue;
-    const cert = CERTIFIED_FORMS[ing.id];
-    const lifted = cert && (ri.prep || "").toLowerCase().includes(cert.label);
-    const ingAllergens = ing.allergens.filter((a) => !(lifted && cert.lifts.allergens.includes(a)));
-    const gluten = ing.contains_gluten && !(lifted && cert.lifts.gluten);
-    if (ri.optional) { ingAllergens.forEach((a) => optionalAdds.add(a)); continue; }
-    ingAllergens.forEach((a) => allergens.add(a));
-    if (ing.animal_product === "meat") vegetarian = false;
-    if (ing.animal_product) vegan = false;
-    if (gluten) glutenFree = false;
-  }
-  return {
-    allergens: [...allergens].sort(),
-    optional_adds: [...optionalAdds].filter((a) => !allergens.has(a)).sort(),
-    vegetarian, vegan, gluten_free: glutenFree,
-  };
-}
 
 // --- Data integrity -------------------------------------------------------
 const ids = seed.recipes.map((r) => r.id);
@@ -133,6 +105,13 @@ for (const r of seed.recipes) {
       check(r.references.some((x) => /usda|fsis|foodsafety\.gov/i.test(x.url)), at, "links a USDA food-safety source for raw meat");
     }
   }
+  for (const [id, text] of Object.entries(DONENESS_TEXT)) {
+    if (recipeIngIds.includes(id)) {
+      check((r.safety_note || "").includes(text), at, `states USDA doneness for ${ING[id].name} ("${text}")`);
+      check(r.steps.join(" ").includes(text), at, `steps tell you to cook ${ING[id].name} until ${text}`);
+      check(r.references.some((x) => /usda|fsis|foodsafety\.gov/i.test(x.url)), at, "links a USDA / FoodSafety.gov source for raw seafood");
+    }
+  }
   if (recipeIngIds.some((id) => RICE.includes(id))) {
     check(/refrigerat/i.test(r.safety_note || ""), at, "includes the cooked-rice storage note");
   }
@@ -157,13 +136,20 @@ for (const r of seed.recipes) {
   check(urls.every((u) => u.startsWith("https://")), at, "all reference links are https");
   check(new Set(urls).size === urls.length, at, "each reference link is listed once");
 
+  if ((r.added_on || "") >= AMOUNTS_RULE_FROM) {
+    const matched = r.references.filter((x) => x.amounts_match);
+    check(matched.length === 1, at, "names exactly one reference whose amounts were matched");
+    check(matched.every((x) => /^Amounts match/.test(x.method_match)), at, "says which amounts match that reference");
+  }
+
   // Tags match the rule-derived tags
-  const d = deriveTags(r);
+  const d = deriveTags(r, ING);
   const t = r.derived_tags;
   check(JSON.stringify([...t.allergens].sort()) === JSON.stringify(d.allergens), at, `allergens match derived (${d.allergens.join(", ") || "none"})`);
   check(t.vegetarian === d.vegetarian, at, `vegetarian tag matches derived (${d.vegetarian})`);
   check(t.vegan === d.vegan, at, `vegan tag matches derived (${d.vegan})`);
   check(t.gluten_free === d.gluten_free, at, `gluten-free tag matches derived (${d.gluten_free})`);
+  check(JSON.stringify([...(r.optional_ingredients_add_allergens || [])].sort()) === JSON.stringify(d.optional_adds), at, "optional-ingredient allergens match derived");
 
   // Verification status (Step 12)
   const v = r.verification;

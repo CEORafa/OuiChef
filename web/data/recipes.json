@@ -1,5 +1,5 @@
 {
-  "schema_version": "0.3",
+  "schema_version": "0.5",
   "ingredients": [
     {
       "id": "salt",
@@ -911,6 +911,363 @@
       "contains_gluten": false,
       "pantry_staple": true,
       "note": ""
+    },
+    {
+      "id": "onion_powder",
+      "name": "Onion powder",
+      "category": "Seasoning",
+      "synonyms": [
+        "granulated onion"
+      ],
+      "default_unit": "tsp",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": true,
+      "note": ""
+    },
+    {
+      "id": "curry_powder",
+      "name": "Curry powder",
+      "category": "Seasoning",
+      "synonyms": [
+        "madras curry powder"
+      ],
+      "default_unit": "tsp",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": true,
+      "note": "A spice blend; heat varies by brand."
+    },
+    {
+      "id": "cocoa_powder",
+      "name": "Cocoa powder",
+      "category": "Baking",
+      "synonyms": [
+        "unsweetened cocoa",
+        "cocoa"
+      ],
+      "default_unit": "tbsp",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": true,
+      "note": ""
+    },
+    {
+      "id": "chocolate_chips",
+      "name": "Chocolate chips",
+      "category": "Baking",
+      "synonyms": [
+        "semisweet chocolate chips",
+        "chocolate morsels",
+        "chocolate chunks"
+      ],
+      "default_unit": "cup",
+      "allergens": [
+        "milk",
+        "soy"
+      ],
+      "animal_product": "animal",
+      "contains_gluten": false,
+      "pantry_staple": true,
+      "note": "Treated as containing milk and soy: most semisweet chips do. Some brands are dairy-free; check the label."
+    },
+    {
+      "id": "tomato_sauce",
+      "name": "Tomato sauce",
+      "category": "Canned & jarred",
+      "synonyms": [
+        "canned tomato sauce"
+      ],
+      "default_unit": "oz",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": true,
+      "note": "Plain canned tomato sauce, not pasta sauce."
+    },
+    {
+      "id": "canned_chickpeas",
+      "name": "Canned chickpeas",
+      "category": "Canned & jarred",
+      "synonyms": [
+        "chickpeas",
+        "garbanzo beans",
+        "garbanzos"
+      ],
+      "default_unit": "can (15 oz)",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": true,
+      "note": ""
+    },
+    {
+      "id": "dried_lentils",
+      "name": "Dried lentils",
+      "category": "Grains & bread",
+      "synonyms": [
+        "lentils",
+        "brown lentils",
+        "green lentils"
+      ],
+      "default_unit": "cup",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": true,
+      "note": "Rinse and pick out any small stones before cooking."
+    },
+    {
+      "id": "vegetable_broth",
+      "name": "Vegetable broth",
+      "category": "Canned & jarred",
+      "synonyms": [
+        "vegetable stock",
+        "veggie broth"
+      ],
+      "default_unit": "cup",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": true,
+      "pantry_staple": true,
+      "note": "Treated as containing gluten: some brands add wheat. Use certified gluten-free broth if needed."
+    },
+    {
+      "id": "tahini",
+      "name": "Tahini",
+      "category": "Condiments & sauces",
+      "synonyms": [
+        "sesame paste",
+        "tahina"
+      ],
+      "default_unit": "tbsp",
+      "allergens": [
+        "sesame"
+      ],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": true,
+      "note": "Made from sesame seeds."
+    },
+    {
+      "id": "ketchup",
+      "name": "Ketchup",
+      "category": "Condiments & sauces",
+      "synonyms": [
+        "catsup"
+      ],
+      "default_unit": "tbsp",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": true,
+      "note": ""
+    },
+    {
+      "id": "yellow_mustard",
+      "name": "Yellow mustard",
+      "category": "Condiments & sauces",
+      "synonyms": [
+        "mustard",
+        "prepared mustard"
+      ],
+      "default_unit": "tsp",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": true,
+      "note": ""
+    },
+    {
+      "id": "worcestershire_sauce",
+      "name": "Worcestershire sauce",
+      "category": "Condiments & sauces",
+      "synonyms": [
+        "worcestershire"
+      ],
+      "default_unit": "tsp",
+      "allergens": [
+        "fish"
+      ],
+      "animal_product": "meat",
+      "contains_gluten": false,
+      "pantry_staple": true,
+      "note": "Traditional Worcestershire contains anchovies, so it is not vegetarian. Some brands use malt vinegar (barley); check the label if avoiding gluten."
+    },
+    {
+      "id": "red_wine_vinegar",
+      "name": "Red wine vinegar",
+      "category": "Condiments & sauces",
+      "synonyms": [],
+      "default_unit": "tbsp",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": true,
+      "note": ""
+    },
+    {
+      "id": "crusty_bread",
+      "name": "Crusty bread",
+      "category": "Grains & bread",
+      "synonyms": [
+        "french bread",
+        "baguette",
+        "ciabatta",
+        "italian bread"
+      ],
+      "default_unit": "loaf",
+      "allergens": [
+        "wheat"
+      ],
+      "animal_product": null,
+      "contains_gluten": true,
+      "pantry_staple": false,
+      "note": "Some loaves contain milk or egg; check the label."
+    },
+    {
+      "id": "canned_tuna",
+      "name": "Canned tuna",
+      "category": "Canned & jarred",
+      "synonyms": [
+        "tuna",
+        "tuna fish",
+        "white tuna"
+      ],
+      "default_unit": "can (5-6 oz)",
+      "allergens": [
+        "fish"
+      ],
+      "animal_product": "meat",
+      "contains_gluten": false,
+      "pantry_staple": true,
+      "note": "Already cooked; drain well."
+    },
+    {
+      "id": "shrimp",
+      "name": "Shrimp",
+      "category": "Meat & protein",
+      "synonyms": [
+        "prawns",
+        "raw shrimp"
+      ],
+      "default_unit": "lb",
+      "allergens": [
+        "shellfish"
+      ],
+      "animal_product": "meat",
+      "contains_gluten": false,
+      "pantry_staple": false,
+      "note": ""
+    },
+    {
+      "id": "salmon",
+      "name": "Salmon",
+      "category": "Meat & protein",
+      "synonyms": [
+        "salmon fillets",
+        "salmon fillet"
+      ],
+      "default_unit": "lb",
+      "allergens": [
+        "fish"
+      ],
+      "animal_product": "meat",
+      "contains_gluten": false,
+      "pantry_staple": false,
+      "note": ""
+    },
+    {
+      "id": "cucumber",
+      "name": "Cucumber",
+      "category": "Produce",
+      "synonyms": [
+        "cucumbers",
+        "english cucumber"
+      ],
+      "default_unit": "whole",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": false,
+      "note": ""
+    },
+    {
+      "id": "red_onion",
+      "name": "Red onion",
+      "category": "Produce",
+      "synonyms": [
+        "purple onion"
+      ],
+      "default_unit": "whole",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": false,
+      "note": ""
+    },
+    {
+      "id": "avocado",
+      "name": "Avocado",
+      "category": "Produce",
+      "synonyms": [
+        "avocados",
+        "hass avocado"
+      ],
+      "default_unit": "whole",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": false,
+      "note": ""
+    },
+    {
+      "id": "lime",
+      "name": "Lime",
+      "category": "Produce",
+      "synonyms": [
+        "limes",
+        "lime juice"
+      ],
+      "default_unit": "whole",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": false,
+      "note": ""
+    },
+    {
+      "id": "fresh_cilantro",
+      "name": "Fresh cilantro",
+      "category": "Produce",
+      "synonyms": [
+        "cilantro",
+        "coriander leaves"
+      ],
+      "default_unit": "tbsp",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": false,
+      "note": ""
+    },
+    {
+      "id": "green_beans",
+      "name": "Green beans",
+      "category": "Produce",
+      "synonyms": [
+        "string beans",
+        "snap beans"
+      ],
+      "default_unit": "lb",
+      "allergens": [],
+      "animal_product": null,
+      "contains_gluten": false,
+      "pantry_staple": false,
+      "note": ""
     }
   ],
   "substitutes": [
@@ -1043,6 +1400,51 @@
       "missing": "broccoli",
       "use": "frozen_peas",
       "how": "Use about half as much; add at the end, peas need only 1-2 minutes."
+    },
+    {
+      "missing": "lime",
+      "use": "lemon",
+      "how": "Use the same amount of lemon juice."
+    },
+    {
+      "missing": "lemon",
+      "use": "lime",
+      "how": "Use the same amount of lime juice."
+    },
+    {
+      "missing": "red_onion",
+      "use": "yellow_onion",
+      "how": "Use the same amount; slice it very thin, since yellow onion is sharper raw."
+    },
+    {
+      "missing": "onion_powder",
+      "use": "garlic_powder",
+      "how": "Use the same amount; the flavor changes but stays savory."
+    },
+    {
+      "missing": "vegetable_broth",
+      "use": "chicken_broth",
+      "how": "Use the same amount. No longer vegetarian."
+    },
+    {
+      "missing": "tomato_sauce",
+      "use": "canned_crushed_tomatoes",
+      "how": "Use the same amount; the dish will be a little chunkier."
+    },
+    {
+      "missing": "crusty_bread",
+      "use": "sandwich_bread",
+      "how": "Spread the butter on slices and bake 6-8 minutes, unwrapped."
+    },
+    {
+      "missing": "red_wine_vinegar",
+      "use": "white_vinegar",
+      "how": "Use about half as much; white vinegar is sharper."
+    },
+    {
+      "missing": "fresh_cilantro",
+      "use": "fresh_parsley",
+      "how": "Use the same amount."
     }
   ],
   "recipes": [
@@ -7403,6 +7805,3202 @@
           "method_match": "Same cornstarch-thickened broth with beaten eggs and green onions."
         }
       ],
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "microwave_mug_eggs",
+      "title": "Microwave Mug Scrambled Eggs",
+      "servings": 1,
+      "prep_min": 2,
+      "cook_min": 2,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Breakfast",
+      "equipment": [
+        "microwave",
+        "microwave-safe mug"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "eggs",
+          "qty": 2,
+          "unit": "whole",
+          "prep": "",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "milk",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "cheddar_cheese",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "shredded",
+          "optional": true,
+          "core": false
+        },
+        {
+          "ingredient_id": "butter",
+          "qty": 1,
+          "unit": "tsp",
+          "prep": "or cooking spray, for the mug",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 1,
+          "unit": "pinch",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 1,
+          "unit": "pinch",
+          "prep": "",
+          "optional": true,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Grease a 12-oz microwave-safe mug with the butter or cooking spray.",
+        "Crack the eggs into the mug, add the milk, cheese and salt, and beat with a fork until no streaks of white remain.",
+        "Microwave on high for 30 seconds, then stir, pulling the cooked edges into the middle.",
+        "Microwave 60 to 80 seconds more, stopping to stir every 20 seconds, until the eggs are puffed and fully set with no liquid left.",
+        "Let it stand 30 seconds (the mug is hot), season with pepper and eat."
+      ],
+      "safety_note": "USDA advises cooking eggs until the yolk and white are firm. Microwaves heat unevenly, so stir as directed and cook until no liquid egg remains.",
+      "derived_tags": {
+        "allergens": [
+          "egg",
+          "milk"
+        ],
+        "vegetarian": true,
+        "vegan": false,
+        "gluten_free": true
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "Incredible Egg (via Tennessee Dept. of Health)",
+          "title": "Microwave Cheese & Pepper Coffee Cup Scramble",
+          "url": "https://www.tn.gov/wfhtn/resources/recipes/breakfast/microwave-cheese---pepper-coffee-cup-scramble.html",
+          "method_match": "Amounts match: 2 eggs, 2 tbsp milk, 2 tbsp cheddar in a greased 12-oz mug; 30 seconds, stir, then 70-80 seconds.",
+          "amounts_match": true
+        },
+        {
+          "source": "Cooking Classy",
+          "title": "Microwave Eggs in a Mug",
+          "url": "https://www.cookingclassy.com/wprm_print/29880",
+          "method_match": "Same method: greased mug, short bursts with stirring until just set."
+        },
+        {
+          "source": "Mississippi State University Extension",
+          "title": "How to Make a Microwave Southwest Scramble",
+          "url": "https://extension.msstate.edu/node/36967",
+          "method_match": "Same 30-second start, stir, then 70-80 seconds until puffed and set."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "microwave_baked_potato",
+      "title": "Microwave Baked Potato",
+      "servings": 1,
+      "prep_min": 2,
+      "cook_min": 8,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Side",
+      "equipment": [
+        "microwave",
+        "microwave-safe plate"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "potato",
+          "qty": 0.5,
+          "unit": "lb",
+          "prep": "1 medium russet (8-10 oz)",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "olive_oil",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 1,
+          "unit": "pinch",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "butter",
+          "qty": 1,
+          "unit": "tbsp",
+          "prep": "for serving",
+          "optional": true,
+          "core": false
+        },
+        {
+          "ingredient_id": "cheddar_cheese",
+          "qty": 0.25,
+          "unit": "cup",
+          "prep": "shredded, for serving",
+          "optional": true,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Scrub the potato, dry it, and poke it 4 or 5 times on each side with a fork so steam can escape.",
+        "Rub it with the oil and season with the salt and pepper. Set it on a microwave-safe plate.",
+        "Microwave on high 5 minutes. Flip it with tongs or an oven mitt; it will be very hot.",
+        "Microwave 3 minutes more. If a knife doesn't slide easily into the center, keep going in 1-minute bursts.",
+        "Split it open, fluff the inside with a fork, and top with butter and cheese if you like."
+      ],
+      "safety_note": "Always pierce the skin so steam can escape, and use an oven mitt: the potato and plate get very hot.",
+      "derived_tags": {
+        "allergens": [],
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true
+      },
+      "optional_ingredients_add_allergens": [
+        "milk"
+      ],
+      "references": [
+        {
+          "source": "The Kitchn",
+          "title": "How To Bake a Potato in the Microwave",
+          "url": "https://www.thekitchn.com/how-to-bake-a-potato-in-the-microwave-226751",
+          "method_match": "Amounts match: 1 russet, poked, rubbed with oil and salt; 5 minutes, flip, 3 minutes, then 1-minute bursts.",
+          "amounts_match": true
+        },
+        {
+          "source": "Mississippi State University Extension",
+          "title": "How to Make Microwave Baked Potatoes",
+          "url": "https://extension.msstate.edu/blogs/extension-for-real-life/how-make-microwave-baked-potatoes",
+          "method_match": "Same method: pierce the skin, cook about 4-5 minutes per side, check with a knife."
+        },
+        {
+          "source": "Alphafoodie",
+          "title": "Microwave Baked Potato",
+          "url": "https://www.alphafoodie.com/microwave-baked-potato/",
+          "method_match": "Same timing for one medium potato: about 4 minutes per side."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "air_fryer_chicken_breast",
+      "title": "Air Fryer Chicken Breasts",
+      "servings": 2,
+      "prep_min": 5,
+      "cook_min": 14,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Dinner",
+      "equipment": [
+        "air fryer",
+        "meat thermometer"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "chicken_breast",
+          "qty": 1,
+          "unit": "lb",
+          "prep": "about 2 boneless, skinless breasts",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "paprika",
+          "qty": 1,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "garlic_powder",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "onion_powder",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "olive_oil",
+          "qty": 1,
+          "unit": "tbsp",
+          "prep": "helps browning",
+          "optional": true,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Pat the chicken dry. If one end is much thicker, pound it so the breasts are an even thickness.",
+        "Mix the paprika, salt, pepper, garlic powder and onion powder. Brush the chicken with the oil if using, then rub the spice mix all over.",
+        "Preheat the air fryer to 380°F. Lay the chicken in the basket in a single layer, smooth side down.",
+        "Air fry 6 minutes, flip, then cook 6 to 8 minutes more until a thermometer in the thickest part reads 165°F.",
+        "Rest 5 minutes before slicing."
+      ],
+      "safety_note": "Chicken must reach 165 F (74 C) inside (USDA). Wash hands, boards and knives after touching raw chicken, and keep it away from ready-to-eat food.",
+      "derived_tags": {
+        "allergens": [],
+        "vegetarian": false,
+        "vegan": false,
+        "gluten_free": true
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "Bake It With Love",
+          "title": "Air Fryer Chicken Breast",
+          "url": "https://bakeitwithlove.com/air-fryer-chicken-breast",
+          "method_match": "Amounts match: 1 lb breasts, 1 tsp paprika, 1/2 tsp each salt, pepper, garlic powder and onion powder; 380 F, 6 minutes then 6-8 more, to 165 F.",
+          "amounts_match": true
+        },
+        {
+          "source": "Jo Cooks",
+          "title": "Air Fryer Chicken Breast",
+          "url": "https://www.jocooks.com/recipes/air-fryer-chicken-breast/",
+          "method_match": "Same 380 F method with garlic powder, onion powder and paprika."
+        },
+        {
+          "source": "Skinnytaste",
+          "title": "Air Fryer Chicken Breast",
+          "url": "https://www.skinnytaste.com/air-fryer-chicken-breast",
+          "method_match": "Same 380 F, 4-6 minutes per side to 165 F."
+        },
+        {
+          "source": "USDA FSIS",
+          "title": "Safe Minimum Internal Temperature Chart",
+          "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+          "method_match": "Source for the safe minimum internal temperature."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "air_fryer_fries",
+      "title": "Air Fryer French Fries",
+      "servings": 3,
+      "prep_min": 15,
+      "cook_min": 35,
+      "inactive_min": 10,
+      "difficulty": "Easy",
+      "meal": "Side",
+      "equipment": [
+        "air fryer"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "potato",
+          "qty": 1.5,
+          "unit": "lb",
+          "prep": "russet, peeled",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "vegetable_oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "divided",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "plus more to taste",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 1,
+          "unit": "pinch",
+          "prep": "",
+          "optional": false,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Cut the potatoes lengthwise into 1/2-inch planks, then into 1/2-inch sticks.",
+        "Rinse the sticks in a bowl of water, changing the water until it stays clear. Cover with hot tap water and soak 10 minutes.",
+        "Drain, spread on paper towels and pat very dry. Toss with 1 tbsp of the oil.",
+        "Air fry at 350°F for 8 minutes. Toss, then cook 5 to 10 minutes more until soft and pale.",
+        "Toss with the remaining 1 tbsp oil and the salt. Raise the heat to 400°F and cook 15 to 20 minutes, tossing every 5 minutes, until golden and crisp. Season with pepper and serve."
+      ],
+      "safety_note": "",
+      "derived_tags": {
+        "allergens": [],
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "America's Test Kitchen",
+          "title": "Air-Fryer French Fries",
+          "url": "https://www.americastestkitchen.com/recipes/11347-air-fryer-french-fries",
+          "method_match": "Amounts match: 1 1/2 lb russets, 2 tbsp oil in two stages, 1/2 tsp salt; rinse and 10-minute hot soak; 350 F then 400 F.",
+          "amounts_match": true
+        },
+        {
+          "source": "Food Network Kitchen",
+          "title": "Air Fryer French Fries",
+          "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/air-fryer-french-fries-7217365",
+          "method_match": "Same russet-and-oil method in a single layer."
+        },
+        {
+          "source": "Tastes Better From Scratch",
+          "title": "Air Fryer Fries",
+          "url": "https://tastesbetterfromscratch.com/air-fryer-fries/",
+          "method_match": "Same hot-water soak and pat-dry step before air frying."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "air_fryer_broccoli",
+      "title": "Air Fryer Broccoli",
+      "servings": 4,
+      "prep_min": 5,
+      "cook_min": 10,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Side",
+      "equipment": [
+        "air fryer"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "broccoli",
+          "qty": 5,
+          "unit": "cup",
+          "prep": "12 oz florets, bite-sized",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "olive_oil",
+          "qty": 1,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "garlic_powder",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "lemon",
+          "qty": 0.5,
+          "unit": "whole",
+          "prep": "juiced, for serving",
+          "optional": true,
+          "core": false
+        },
+        {
+          "ingredient_id": "parmesan_cheese",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "grated, for serving",
+          "optional": true,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Preheat the air fryer to 375°F.",
+        "Toss the broccoli with the oil, garlic powder, salt and pepper until evenly coated.",
+        "Spread it in a single layer in the basket (in batches if needed) and air fry 8 to 10 minutes, shaking halfway, until the edges are crisp and the stems are tender.",
+        "Finish with a squeeze of lemon or a sprinkle of parmesan if you like."
+      ],
+      "safety_note": "",
+      "derived_tags": {
+        "allergens": [],
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true
+      },
+      "optional_ingredients_add_allergens": [
+        "milk"
+      ],
+      "references": [
+        {
+          "source": "Gimme Some Oven",
+          "title": "Air Fryer Broccoli",
+          "url": "https://www.gimmesomeoven.com/air-fryer-broccoli/print/90163",
+          "method_match": "Amounts match: 12 oz florets, 1 tbsp olive oil, 1/2 tsp salt, 1/2 tsp garlic powder, 1/4 tsp pepper; 375 F for 8-10 minutes.",
+          "amounts_match": true
+        },
+        {
+          "source": "Budget Bytes",
+          "title": "Air Fryer Broccoli",
+          "url": "https://www.budgetbytes.com/air-fryer-broccoli/",
+          "method_match": "Same oil and garlic powder toss, florets spaced out in the basket."
+        },
+        {
+          "source": "Downshiftology",
+          "title": "Air Fryer Broccoli",
+          "url": "https://downshiftology.com/recipes/air-fryer-broccoli/",
+          "method_match": "Same olive oil, garlic powder, salt and pepper seasoning."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "mug_brownie",
+      "title": "Microwave Mug Brownie",
+      "servings": 1,
+      "prep_min": 3,
+      "cook_min": 1,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Dessert",
+      "equipment": [
+        "microwave",
+        "microwave-safe mug"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "cocoa_powder",
+          "qty": 3,
+          "unit": "tbsp",
+          "prep": "unsweetened",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "all_purpose_flour",
+          "qty": 3,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "granulated_sugar",
+          "qty": 3,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 1,
+          "unit": "pinch",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "milk",
+          "qty": 3,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "vegetable_oil",
+          "qty": 2.5,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "vanilla_extract",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "chocolate_chips",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": true,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "In a 10- to 12-oz microwave-safe mug, stir the cocoa, flour, sugar and salt with a fork.",
+        "Add the milk, oil and vanilla and stir until no dry flour remains. Stir in the chocolate chips if using.",
+        "Microwave on high for 1 minute. If the center still looks wet, microwave in 10-second bursts until the top is just set but still soft.",
+        "Let it cool for a minute before eating; the mug will be hot."
+      ],
+      "safety_note": "Don't eat the batter raw: it contains raw flour. The mug gets very hot.",
+      "derived_tags": {
+        "allergens": [
+          "milk",
+          "wheat"
+        ],
+        "vegetarian": true,
+        "vegan": false,
+        "gluten_free": false
+      },
+      "optional_ingredients_add_allergens": [
+        "soy"
+      ],
+      "references": [
+        {
+          "source": "I Am Baker",
+          "title": "Brownie in a Mug",
+          "url": "https://iambaker.net/brownie-in-a-mug/",
+          "method_match": "Amounts match: 3 tbsp each cocoa, flour, sugar and milk, 2 1/2 tbsp oil, 1/4 tsp vanilla, optional 2 tbsp chips; 1 minute on high.",
+          "amounts_match": true
+        },
+        {
+          "source": "Bigger Bolder Baking",
+          "title": "1 Minute Microwave Brownie In A Mug",
+          "url": "https://www.biggerbolderbaking.com/wprm_print/1-minute-microwave-brownie-in-a-mug-recipe",
+          "method_match": "Same method: dry ingredients mixed in the mug, then milk, oil and vanilla."
+        },
+        {
+          "source": "Preppy Kitchen",
+          "title": "Brownie in a Mug",
+          "url": "https://preppykitchen.com/brownie-in-a-mug/",
+          "method_match": "Same cocoa, flour, sugar, milk, oil and vanilla batter in a 10-12 oz mug."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "microwave_oatmeal",
+      "title": "2-Minute Microwave Oatmeal",
+      "servings": 1,
+      "prep_min": 1,
+      "cook_min": 2,
+      "inactive_min": 1,
+      "difficulty": "Easy",
+      "meal": "Breakfast",
+      "equipment": [
+        "microwave",
+        "microwave-safe bowl"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "rolled_oats",
+          "qty": 0.5,
+          "unit": "cup",
+          "prep": "old-fashioned",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.125,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "ground_cinnamon",
+          "qty": 0.125,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "honey",
+          "qty": 1,
+          "unit": "tbsp",
+          "prep": "for topping",
+          "optional": true,
+          "core": false
+        },
+        {
+          "ingredient_id": "banana",
+          "qty": 0.5,
+          "unit": "whole",
+          "prep": "sliced, for topping",
+          "optional": true,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "In a microwave-safe bowl with tall sides (oats foam up), stir together the oats, 3/4 cup water, the salt and the cinnamon.",
+        "Microwave on high 2 minutes. If there's still a lot of liquid, cook 10 to 30 seconds more.",
+        "Stir and let stand 1 to 2 minutes to thicken. Top with honey and sliced banana if you like."
+      ],
+      "safety_note": "Use a bowl with plenty of room: oats can boil over in the microwave. Honey isn't safe for babies under 1.",
+      "derived_tags": {
+        "allergens": [],
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": false
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "A Couple Cooks",
+          "title": "Microwave Oatmeal (2 Minutes!)",
+          "url": "https://www.acouplecooks.com/microwave-oatmeal/print/145686/",
+          "method_match": "Amounts match: 1/2 cup rolled oats, 3/4 cup water, 1/8 tsp salt, 1/8 tsp cinnamon; 2 minutes on high, then stand 1-2 minutes.",
+          "amounts_match": true
+        },
+        {
+          "source": "WeightWatchers",
+          "title": "Microwave old-fashioned oatmeal",
+          "url": "https://weightwatchers.com/ca/en/recipe/microwave-old-fashioned-oatmeal/5dbaefe44957f900f318bea1",
+          "method_match": "Same 1/2 cup rolled oats microwaved on high until tender, then left to stand."
+        },
+        {
+          "source": "Montana State University Extension",
+          "title": "Cooked Oatmeal",
+          "url": "https://montana.edu/extension/buyeatlivebetter/recipes/cookedoatmeal/index.html",
+          "method_match": "Same microwave method in a large bowl so it doesn't boil over."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "garlic_bread",
+      "title": "Garlic Bread",
+      "servings": 6,
+      "prep_min": 10,
+      "cook_min": 15,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Side",
+      "equipment": [
+        "stovetop",
+        "skillet",
+        "oven"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "crusty_bread",
+          "qty": 1,
+          "unit": "loaf",
+          "prep": "1 lb ciabatta or French bread",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "butter",
+          "qty": 6,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "olive_oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "garlic",
+          "qty": 3,
+          "unit": "clove",
+          "prep": "minced",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "fresh_parsley",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "finely chopped",
+          "optional": false,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Heat the oven to 400°F with a rack in the middle.",
+        "Melt the butter with the olive oil in a small skillet over low heat. Add the garlic and cook 1 to 2 minutes until soft and fragrant, without browning.",
+        "Off the heat, stir in the salt, pepper and parsley.",
+        "Slice the bread in half horizontally and spoon the garlic butter over both cut sides. Put the halves back together and wrap in foil.",
+        "Bake 10 minutes, then unwrap and bake about 5 minutes more until toasted at the edges. Slice and serve."
+      ],
+      "safety_note": "",
+      "derived_tags": {
+        "allergens": [
+          "milk",
+          "wheat"
+        ],
+        "vegetarian": true,
+        "vegan": false,
+        "gluten_free": false
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "Once Upon a Chef",
+          "title": "Garlic Bread",
+          "url": "https://www.onceuponachef.com/recipes/garlic-bread.html",
+          "method_match": "Amounts match: 6 tbsp butter, 2 tbsp olive oil, 3 garlic cloves, 1/2 tsp salt, 1/4 tsp pepper, 2 tbsp parsley, 1-lb loaf; 400 F wrapped 10 minutes, then 5 uncovered.",
+          "amounts_match": true
+        },
+        {
+          "source": "The Recipe Critic",
+          "title": "The Best Homemade Garlic Bread",
+          "url": "https://therecipecritic.com/the-best-homemade-garlic-bread/",
+          "method_match": "Same 400 F bake of a halved loaf spread with garlic butter."
+        },
+        {
+          "source": "The Daily Meal",
+          "title": "Easy Garlic Bread Recipe",
+          "url": "https://www.thedailymeal.com/1154191/easy-garlic-bread-recipe",
+          "method_match": "Same butter, garlic and parsley spread baked at 400 F."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "roasted_broccoli",
+      "title": "Roasted Broccoli",
+      "servings": 4,
+      "prep_min": 10,
+      "cook_min": 25,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Side",
+      "equipment": [
+        "oven",
+        "sheet pan"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "broccoli",
+          "qty": 6,
+          "unit": "cup",
+          "prep": "1 bunch (about 1 1/2 lb), cut into florets",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "olive_oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "lemon",
+          "qty": 0.5,
+          "unit": "whole",
+          "prep": "cut into wedges",
+          "optional": true,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Heat the oven to 425°F.",
+        "Cut the broccoli into florets of similar size. Peel the thick stem and slice it into coins so nothing goes to waste.",
+        "Toss the broccoli with the oil, salt and pepper on a sheet pan and spread it out so the pieces aren't crowded.",
+        "Roast 20 to 25 minutes, turning once, until the edges are browned and the stems are tender.",
+        "Squeeze lemon over the top if you like and serve."
+      ],
+      "safety_note": "",
+      "derived_tags": {
+        "allergens": [],
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "Inspired Taste",
+          "title": "Roasted Broccoli",
+          "url": "https://inspiredtaste.net/37994/roasted-broccoli",
+          "method_match": "Amounts match: 1 1/2 lb broccoli, 2 tbsp oil, 1/2 tsp salt, 1/4 tsp pepper, optional lemon; 425 F for 20-30 minutes.",
+          "amounts_match": true
+        },
+        {
+          "source": "Cookie and Kate",
+          "title": "Perfect Roasted Broccoli",
+          "url": "https://cookieandkate.com/perfect-roasted-broccoli-recipe/",
+          "method_match": "Same 2 tbsp olive oil and 425 F roast."
+        },
+        {
+          "source": "Well Plated",
+          "title": "Roasted Broccoli",
+          "url": "https://www.wellplated.com/roasted-broccoli/",
+          "method_match": "Same 425 F roast with the peeled stem cut into pieces."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "mexican_rice",
+      "title": "Easy Mexican Rice",
+      "servings": 6,
+      "prep_min": 5,
+      "cook_min": 30,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Side",
+      "equipment": [
+        "stovetop",
+        "large skillet with lid"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "white_rice",
+          "qty": 1,
+          "unit": "cup",
+          "prep": "long-grain, uncooked",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "butter",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "ground_cumin",
+          "qty": 1,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "chili_powder",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "onion_powder",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "tomato_sauce",
+          "qty": 8,
+          "unit": "oz",
+          "prep": "1 can",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "chicken_broth",
+          "qty": 2,
+          "unit": "cup",
+          "prep": "or vegetable broth",
+          "optional": false,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Melt the butter in a large skillet that has a lid over medium heat.",
+        "Add the rice, cumin, chili powder, salt and onion powder and stir 1 to 2 minutes to toast the rice.",
+        "Whisk in the tomato sauce and chicken broth and bring to a boil.",
+        "Cover, turn the heat down to a steady simmer, and cook 25 minutes without lifting the lid, until the liquid is absorbed and the rice is tender.",
+        "Fluff with a fork and serve."
+      ],
+      "safety_note": "Refrigerate cooked rice within 1-2 hours and eat leftovers within 3-4 days; reheat until steaming hot. Use vegetable broth to make this vegetarian.",
+      "derived_tags": {
+        "allergens": [
+          "milk"
+        ],
+        "vegetarian": false,
+        "vegan": false,
+        "gluten_free": false
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "Le Crème de la Crumb",
+          "title": "Super Easy Mexican Rice",
+          "url": "https://www.lecremedelacrumb.com/wprm_print/super-easy-mexican-rice-spanish-rice",
+          "method_match": "Amounts match: 1 cup rice, 2 tbsp butter, 1 tsp cumin, 1/2 tsp each chili powder, salt and onion powder, 8 oz tomato sauce, 2 cups broth; covered 25 minutes.",
+          "amounts_match": true
+        },
+        {
+          "source": "Spend With Pennies",
+          "title": "Mexican Rice",
+          "url": "https://www.spendwithpennies.com/mexican-rice/",
+          "method_match": "Same toasted rice simmered in broth and tomato sauce with cumin and chili powder."
+        },
+        {
+          "source": "I Heart Naptime",
+          "title": "Easy Authentic Mexican Rice",
+          "url": "https://www.iheartnaptime.net/easy-mexican-rice",
+          "method_match": "Same broth, tomato sauce and cumin, covered until absorbed."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "cucumber_tomato_salad",
+      "title": "Cucumber Tomato Salad",
+      "servings": 4,
+      "prep_min": 15,
+      "cook_min": 0,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Side",
+      "equipment": [
+        "mixing bowls"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "cucumber",
+          "qty": 1,
+          "unit": "whole",
+          "prep": "chopped (about 2 cups)",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "tomato",
+          "qty": 2,
+          "unit": "whole",
+          "prep": "chopped (about 2 cups)",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "red_onion",
+          "qty": 0.25,
+          "unit": "whole",
+          "prep": "thinly sliced (about 1/4 cup)",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "fresh_parsley",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "chopped",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "olive_oil",
+          "qty": 3,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "red_wine_vinegar",
+          "qty": 1,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "lemon",
+          "qty": 0.5,
+          "unit": "whole",
+          "prep": "juiced (about 1 tbsp)",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Put the cucumber, tomatoes, red onion and parsley in a large bowl.",
+        "In a small bowl, whisk the olive oil, red wine vinegar, lemon juice, salt and pepper.",
+        "Pour the dressing over the vegetables just before serving and toss."
+      ],
+      "safety_note": "",
+      "derived_tags": {
+        "allergens": [],
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "The Forked Spoon",
+          "title": "Cucumber Tomato Salad",
+          "url": "https://theforkedspoon.com/wprm_print/cucumber-tomato-salad",
+          "method_match": "Amounts match: 2 cups each cucumber and tomato, 1/4 cup red onion, 2 tbsp parsley, 3 tbsp olive oil, 1 tbsp each red wine vinegar and lemon juice, 1/2 tsp salt, 1/4 tsp pepper.",
+          "amounts_match": true
+        },
+        {
+          "source": "Love and Lemons",
+          "title": "Cucumber Tomato Salad",
+          "url": "https://www.loveandlemons.com/cucumber-tomato-salad/",
+          "method_match": "Same lemon, red wine vinegar and olive oil dressing over cucumber, tomato and onion."
+        },
+        {
+          "source": "Natasha's Kitchen",
+          "title": "Cucumber Tomato Salad",
+          "url": "https://natashaskitchen.com/wprm_print/cucumber-tomato-salad",
+          "method_match": "Same cucumber, tomato and red onion base."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "garlic_green_beans",
+      "title": "Garlic Sautéed Green Beans",
+      "servings": 4,
+      "prep_min": 5,
+      "cook_min": 6,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Side",
+      "equipment": [
+        "stovetop",
+        "large skillet"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "green_beans",
+          "qty": 1,
+          "unit": "lb",
+          "prep": "trimmed",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "olive_oil",
+          "qty": 1,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "garlic",
+          "qty": 3,
+          "unit": "clove",
+          "prep": "finely minced",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Heat a large skillet over high heat. When it's hot, add the oil and the green beans.",
+        "Cook, tossing now and then, about 5 minutes, until the beans are bright green, tender-crisp and blistered in spots.",
+        "Add the garlic and cook 1 minute more, tossing so it doesn't burn.",
+        "Take the pan off the heat, toss with the salt and serve."
+      ],
+      "safety_note": "",
+      "derived_tags": {
+        "allergens": [],
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "The Endless Meal",
+          "title": "Sauteed Green Beans with Garlic",
+          "url": "https://www.theendlessmeal.com/sauteed-green-beans-with-garlic/",
+          "method_match": "Amounts match: 1 lb green beans, 1 tbsp olive oil, 3 garlic cloves, 1/2 tsp salt; about 5 minutes, then 1 minute with the garlic.",
+          "amounts_match": true
+        },
+        {
+          "source": "Food Faith Fitness",
+          "title": "Sautéed Green Beans",
+          "url": "https://www.foodfaithfitness.com/wprm_print/sauteed-green-beans",
+          "method_match": "Same 1 tbsp oil to 1 lb beans, cooked over medium-high, garlic added at the end."
+        },
+        {
+          "source": "America's Test Kitchen",
+          "title": "Sautéed Green Beans with Garlic and Herbs",
+          "url": "https://www.americastestkitchen.com/recipes/4524-saut%C3%A9ed-green-beans-with-garlic-and-herbs",
+          "method_match": "Same skillet method with garlic added once the beans are browned."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "classic_hummus",
+      "title": "Classic Hummus",
+      "servings": 8,
+      "prep_min": 15,
+      "cook_min": 0,
+      "inactive_min": 30,
+      "difficulty": "Easy",
+      "meal": "Side",
+      "equipment": [
+        "food processor or blender"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "canned_chickpeas",
+          "qty": 1,
+          "unit": "can (15 oz)",
+          "prep": "rinsed",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "tahini",
+          "qty": 4,
+          "unit": "tbsp",
+          "prep": "1/4 cup, stirred well",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "lemon",
+          "qty": 1,
+          "unit": "whole",
+          "prep": "juiced (2 tbsp)",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "olive_oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "garlic",
+          "qty": 1,
+          "unit": "clove",
+          "prep": "minced",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "ground_cumin",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Stir 1/4 cup water and the lemon juice together in a cup. In another cup, whisk the tahini and olive oil.",
+        "Process the chickpeas, garlic, salt and cumin in a food processor about 15 seconds until coarsely ground, scraping down the sides.",
+        "With the machine running, pour in the lemon water, then the tahini mixture, and keep processing about 1 minute until very smooth.",
+        "Cover and let it sit 30 minutes so the flavors come together. Drizzle with a little more olive oil to serve."
+      ],
+      "safety_note": "Contains sesame (tahini). Refrigerate leftovers within 2 hours.",
+      "derived_tags": {
+        "allergens": [
+          "sesame"
+        ],
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "America's Test Kitchen",
+          "title": "Classic Hummus",
+          "url": "https://www.americastestkitchen.com/recipes/6873-classic-hummus",
+          "method_match": "Amounts match: 1 can chickpeas, 1/4 cup tahini, 2 tbsp each lemon juice and olive oil, 1/4 cup water, 1 garlic clove, 1/2 tsp salt, 1/4 tsp cumin; rest 30 minutes. (Pinch of cayenne omitted.)",
+          "amounts_match": true
+        },
+        {
+          "source": "University of Maryland Extension",
+          "title": "Hummus Recipe",
+          "url": "https://www.extension.umd.edu/resource/hummus",
+          "method_match": "Same method: lemon water and tahini-oil added in stages to ground chickpeas."
+        },
+        {
+          "source": "Once Upon a Chef",
+          "title": "Hummus",
+          "url": "https://www.onceuponachef.com/recipes/hummus.html",
+          "method_match": "Same chickpea, tahini, lemon, garlic and cumin blend."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "chocolate_chip_cookies",
+      "title": "Classic Chocolate Chip Cookies",
+      "servings": 60,
+      "prep_min": 15,
+      "cook_min": 25,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Dessert",
+      "equipment": [
+        "oven",
+        "baking sheet",
+        "mixing bowls",
+        "electric mixer or wooden spoon"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "all_purpose_flour",
+          "qty": 2.25,
+          "unit": "cup",
+          "prep": "",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "baking_soda",
+          "qty": 1,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 1,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "butter",
+          "qty": 16,
+          "unit": "tbsp",
+          "prep": "2 sticks, softened",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "granulated_sugar",
+          "qty": 0.75,
+          "unit": "cup",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "brown_sugar",
+          "qty": 0.75,
+          "unit": "cup",
+          "prep": "packed",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "vanilla_extract",
+          "qty": 1,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "eggs",
+          "qty": 2,
+          "unit": "whole",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "chocolate_chips",
+          "qty": 2,
+          "unit": "cup",
+          "prep": "one 12-oz bag",
+          "optional": false,
+          "core": true
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Heat the oven to 375°F.",
+        "Whisk the flour, baking soda and salt in a small bowl.",
+        "In a large bowl, beat the butter, granulated sugar, brown sugar and vanilla until creamy. Beat in the eggs one at a time.",
+        "Gradually mix in the flour mixture, then stir in the chocolate chips.",
+        "Drop rounded tablespoons of dough onto ungreased baking sheets and bake 9 to 11 minutes, until golden brown at the edges.",
+        "Cool on the sheets 2 minutes, then move the cookies to a rack to cool completely."
+      ],
+      "safety_note": "Don't eat raw cookie dough: it contains raw egg and raw flour.",
+      "derived_tags": {
+        "allergens": [
+          "egg",
+          "milk",
+          "soy",
+          "wheat"
+        ],
+        "vegetarian": true,
+        "vegan": false,
+        "gluten_free": false
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "Nestlé Toll House",
+          "title": "Original Nestlé Toll House Chocolate Chip Cookies",
+          "url": "https://www.verybestbaking.com/node/24121",
+          "method_match": "Amounts match: 2 1/4 cups flour, 1 tsp each baking soda and salt, 1 cup butter, 3/4 cup each sugar and brown sugar, 1 tsp vanilla, 2 eggs, 2 cups chips; 375 F for 9-11 minutes. (Optional nuts left out.)",
+          "amounts_match": true
+        },
+        {
+          "source": "I Heart Naptime",
+          "title": "Nestle Toll House Cookies",
+          "url": "https://www.iheartnaptime.net/nestle-toll-house-cookie-recipe",
+          "method_match": "Same back-of-the-bag method: cream, add flour mixture, stir in chips, drop by rounded tablespoon."
+        },
+        {
+          "source": "The Daily Meal",
+          "title": "Original Nestlé Toll House Chocolate Chip Cookies",
+          "url": "https://www.thedailymeal.com/recipes/original-nestl-toll-house-chocolate-chip-cookies-recipe-0",
+          "method_match": "Same ingredient list and quantities."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "rice_pudding",
+      "title": "Leftover Rice Pudding",
+      "servings": 4,
+      "prep_min": 2,
+      "cook_min": 20,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Dessert",
+      "equipment": [
+        "stovetop",
+        "saucepan"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "white_rice",
+          "qty": 2,
+          "unit": "cup",
+          "prep": "cooked (leftover)",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "milk",
+          "qty": 2,
+          "unit": "cup",
+          "prep": "",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "granulated_sugar",
+          "qty": 5,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "ground_cinnamon",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "plus more for serving",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "vanilla_extract",
+          "qty": 0.75,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Combine the cooked rice, milk, sugar and cinnamon in a medium saucepan.",
+        "Bring to a gentle simmer over medium heat and cook 15 to 20 minutes, stirring often so it doesn't stick, until thick and creamy.",
+        "Take it off the heat and stir in the vanilla. It thickens more as it cools.",
+        "Serve warm or chilled with a little extra cinnamon on top."
+      ],
+      "safety_note": "Only use cooked rice that was refrigerated within 1-2 hours of cooking. Refrigerate leftovers and eat within 3-4 days.",
+      "derived_tags": {
+        "allergens": [
+          "milk"
+        ],
+        "vegetarian": true,
+        "vegan": false,
+        "gluten_free": true
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "Food Faith Fitness",
+          "title": "Leftover Rice Pudding",
+          "url": "https://www.foodfaithfitness.com/wprm_print/leftover-rice-pudding",
+          "method_match": "Amounts match: 2 cups cooked rice, 2 cups milk, 5 tbsp sugar, 1/2 tsp cinnamon, 3/4 tsp vanilla.",
+          "amounts_match": true
+        },
+        {
+          "source": "Taste of Home",
+          "title": "Leftover Rice Pudding",
+          "url": "https://www.tasteofhome.com/recipes/leftover-rice-pudding/print",
+          "method_match": "Same cooked rice simmered in 2 cups milk with sugar, vanilla added at the end."
+        },
+        {
+          "source": "Insanely Good Recipes",
+          "title": "Rice Pudding with Cooked Rice",
+          "url": "https://insanelygoodrecipes.com/rice-pudding-with-leftover-rice/",
+          "method_match": "Same 15-20 minute simmer, stirring often, until thick."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "pb_energy_bites",
+      "title": "No-Bake Peanut Butter Energy Bites",
+      "servings": 10,
+      "prep_min": 15,
+      "cook_min": 0,
+      "inactive_min": 30,
+      "difficulty": "Easy",
+      "meal": "Dessert",
+      "equipment": [
+        "mixing bowls"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "rolled_oats",
+          "qty": 1.25,
+          "unit": "cup",
+          "prep": "quick or old-fashioned",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "peanut_butter",
+          "qty": 0.5,
+          "unit": "cup",
+          "prep": "",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "honey",
+          "qty": 0.333,
+          "unit": "cup",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "chocolate_chips",
+          "qty": 0.5,
+          "unit": "cup",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "vanilla_extract",
+          "qty": 1,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "ground_cinnamon",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": true,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Stir the oats, peanut butter, honey, chocolate chips, vanilla and cinnamon together in a large bowl until evenly mixed.",
+        "If the mixture is too sticky to roll, chill it 20 to 30 minutes.",
+        "Roll into 1-inch balls.",
+        "Keep them in an airtight container in the fridge for up to a week."
+      ],
+      "safety_note": "Contains peanuts. Honey isn't safe for babies under 1. Keep refrigerated.",
+      "derived_tags": {
+        "allergens": [
+          "milk",
+          "peanut",
+          "soy"
+        ],
+        "vegetarian": true,
+        "vegan": false,
+        "gluten_free": false
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "UTHealth Houston WIC (from University of Maine Extension)",
+          "title": "No-Bake Chocolate Chip Bites",
+          "url": "https://med.uth.edu/wic/recipe/no-bake-chocolate-chip-bites",
+          "method_match": "Amounts match: 1 1/4 cups oats, 1/2 cup chocolate chips, 1/2 cup peanut butter, 1/3 cup honey, 1 tsp vanilla, optional 1/2 tsp cinnamon.",
+          "amounts_match": true
+        },
+        {
+          "source": "University of Nebraska-Lincoln Extension",
+          "title": "Peanut Butter Energy Bites",
+          "url": "https://food.unl.edu/recipe/peanut-butter-energy-bites",
+          "method_match": "Same peanut butter, oats, honey and chocolate chips rolled into balls."
+        },
+        {
+          "source": "Penn State Extension",
+          "title": "Easy Energy Health Bites",
+          "url": "https://extension.psu.edu/easy-energy-health-bites-recipe",
+          "method_match": "Same no-bake method with peanut butter, honey, vanilla, oats and chips."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "chickpea_curry",
+      "title": "Quick Chickpea Curry",
+      "servings": 6,
+      "prep_min": 10,
+      "cook_min": 20,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Dinner",
+      "equipment": [
+        "stovetop",
+        "large pot"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "olive_oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "yellow_onion",
+          "qty": 1,
+          "unit": "whole",
+          "prep": "diced",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "garlic",
+          "qty": 2,
+          "unit": "clove",
+          "prep": "minced",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "canned_chickpeas",
+          "qty": 2,
+          "unit": "can (15 oz)",
+          "prep": "drained",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "tomato_sauce",
+          "qty": 20,
+          "unit": "oz",
+          "prep": "",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "curry_powder",
+          "qty": 1,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "fresh_cilantro",
+          "qty": 4,
+          "unit": "tbsp",
+          "prep": "chopped, for serving",
+          "optional": true,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Cook the onion and garlic in the olive oil in a large pot over medium heat 3 to 5 minutes, until soft.",
+        "Add the drained chickpeas, the tomato sauce, the curry powder and 1 cup water. Stir well.",
+        "Bring to a simmer and cook 10 to 15 minutes, stirring now and then, until slightly thickened. Taste and add salt if needed.",
+        "Top with cilantro and serve over rice or with bread."
+      ],
+      "safety_note": "",
+      "derived_tags": {
+        "allergens": [],
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": true
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "Budget Bytes",
+          "title": "Quick Curried Chickpeas",
+          "url": "https://www.budgetbytes.com/quick-curried-chick-peas/",
+          "method_match": "Amounts match: 2 tbsp olive oil, 1 onion, 2 garlic cloves, 2 cans chickpeas, 20 oz tomato sauce, 1 cup water, 1 tbsp curry powder, cilantro.",
+          "amounts_match": true
+        },
+        {
+          "source": "RecipeTin Eats",
+          "title": "Chickpea Potato Curry (Chana Aloo)",
+          "url": "https://www.recipetineats.com/easy-chickpea-potato-curry-chana-aloo-curry/",
+          "method_match": "Same method: soften onion and garlic, add curry spices, simmer canned chickpeas in tomato about 15 minutes."
+        },
+        {
+          "source": "University of Saskatchewan",
+          "title": "Chickpea Curry",
+          "url": "https://gardening.usask.ca/gardening-advice/gardenline-nested-pages/fitecontent/articles-recipes/article-recipes-pulses/article-recipes-chickpeas/article-recipes-pulses-chickpeas-curry.php",
+          "method_match": "Same onion, garlic, curry powder, tomato and canned chickpeas simmered together."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "lentil_soup",
+      "title": "Hearty Lentil Soup",
+      "servings": 6,
+      "prep_min": 15,
+      "cook_min": 45,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Lunch",
+      "equipment": [
+        "stovetop",
+        "large pot"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "olive_oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "yellow_onion",
+          "qty": 1,
+          "unit": "whole",
+          "prep": "diced",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "carrot",
+          "qty": 2,
+          "unit": "whole",
+          "prep": "diced (about 1 cup)",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "celery",
+          "qty": 3,
+          "unit": "stalk",
+          "prep": "diced (about 1 cup)",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "garlic",
+          "qty": 4,
+          "unit": "clove",
+          "prep": "minced",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "paprika",
+          "qty": 1,
+          "unit": "tsp",
+          "prep": "smoked",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "ground_cumin",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "vegetable_broth",
+          "qty": 8,
+          "unit": "cup",
+          "prep": "",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "canned_crushed_tomatoes",
+          "qty": 28,
+          "unit": "oz",
+          "prep": "1 can",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "dried_lentils",
+          "qty": 2.25,
+          "unit": "cup",
+          "prep": "1 lb brown lentils, rinsed",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "lemon",
+          "qty": 1,
+          "unit": "whole",
+          "prep": "juiced (2 tbsp)",
+          "optional": false,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Heat the olive oil in a large pot over medium heat. Add the onion, carrot, celery, garlic, paprika, salt, pepper and cumin and cook about 5 minutes, until the onion is soft.",
+        "Add the vegetable broth, crushed tomatoes and lentils. Bring to a boil.",
+        "Cover, lower the heat and simmer 30 to 45 minutes, stirring now and then, until the lentils are soft.",
+        "Stir in the lemon juice, taste for salt and serve."
+      ],
+      "safety_note": "Rinse the lentils and pick out any small stones first. Refrigerate leftovers within 2 hours.",
+      "derived_tags": {
+        "allergens": [],
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": false
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "Live Eat Learn",
+          "title": "Lentil Soup",
+          "url": "https://www.liveeatlearn.com/lentil-soup/",
+          "method_match": "Amounts match: 1 onion, 1 cup each carrots and celery, 4 garlic cloves, 1 tsp smoked paprika, 1/2 tsp each salt, pepper and cumin, 8 cups vegetable broth, 28 oz crushed tomatoes, 1 lb brown lentils, 2 tbsp lemon juice; simmer 30-45 minutes. (We use the olive oil option instead of butter so it stays vegan, and leave out the 1/2 tsp coriander.)",
+          "amounts_match": true
+        },
+        {
+          "source": "Connoisseurus Veg",
+          "title": "Lentil Soup",
+          "url": "https://www.connoisseurusveg.com/wprm_print/slow-cooker-lentil-soup",
+          "method_match": "Same 1 lb lentils, onion, carrots, celery, garlic, cumin, 8 cups broth and tomatoes."
+        },
+        {
+          "source": "Feel Good Foodie",
+          "title": "Lentil Soup",
+          "url": "https://feelgoodfoodie.net/recipe/lentil-soup",
+          "method_match": "Same carrot, celery and onion base simmered with lentils, cumin and broth."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "black_bean_tacos",
+      "title": "Spiced Black Bean Tacos",
+      "servings": 4,
+      "prep_min": 5,
+      "cook_min": 10,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Dinner",
+      "equipment": [
+        "stovetop",
+        "large skillet"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "olive_oil",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "canned_black_beans",
+          "qty": 2,
+          "unit": "can (15 oz)",
+          "prep": "drained and rinsed",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "ground_cumin",
+          "qty": 1,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "dried_oregano",
+          "qty": 1,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "chili_powder",
+          "qty": 2,
+          "unit": "tsp",
+          "prep": "",
+          "optional": true,
+          "core": false
+        },
+        {
+          "ingredient_id": "garlic_powder",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "flour_tortillas",
+          "qty": 8,
+          "unit": "whole",
+          "prep": "small",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "avocado",
+          "qty": 1,
+          "unit": "whole",
+          "prep": "sliced, for topping",
+          "optional": true,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Heat the olive oil in a large skillet over medium heat.",
+        "Add the black beans, cumin, oregano, chili powder, garlic powder, salt and pepper. Cook 5 to 8 minutes, stirring, and mash some of the beans so the filling holds together. Add a splash of water if it gets dry.",
+        "Warm the tortillas in a dry pan or the microwave.",
+        "Fill the tortillas with the beans and top with avocado or your favorite toppings."
+      ],
+      "safety_note": "",
+      "derived_tags": {
+        "allergens": [
+          "wheat"
+        ],
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": false
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "Simple Vegan Blog",
+          "title": "The Best Vegan Tacos",
+          "url": "https://simpleveganblog.com/wprm_print/vegan-tacos",
+          "method_match": "Amounts match: 2 tbsp olive oil, 2 cans black beans, 1 tbsp each cumin and oregano, 2 tsp chili powder, 1/2 tsp garlic powder, 1/4 tsp each salt and pepper, 8 small tortillas.",
+          "amounts_match": true
+        },
+        {
+          "source": "Cookie and Kate",
+          "title": "Easy Black Bean Tacos",
+          "url": "https://cookieandkate.com/easy-black-bean-tacos-recipe/print/36222/",
+          "method_match": "Same canned black beans warmed with spices and partly mashed for filling."
+        },
+        {
+          "source": "Spend With Pennies",
+          "title": "Black Bean Tacos",
+          "url": "https://www.spendwithpennies.com/black-bean-tacos/",
+          "method_match": "Same black beans seasoned with chili powder and cumin in a skillet."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "avocado_toast",
+      "title": "Avocado Toast",
+      "servings": 2,
+      "prep_min": 5,
+      "cook_min": 3,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Breakfast",
+      "equipment": [
+        "toaster"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "sandwich_bread",
+          "qty": 2,
+          "unit": "slice",
+          "prep": "any kind",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "avocado",
+          "qty": 1,
+          "unit": "whole",
+          "prep": "large",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "lemon",
+          "qty": 0.25,
+          "unit": "whole",
+          "prep": "juiced (about 1 tsp)",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "olive_oil",
+          "qty": 2,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 1,
+          "unit": "pinch",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 1,
+          "unit": "pinch",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "red_pepper_flakes",
+          "qty": 1,
+          "unit": "pinch",
+          "prep": "",
+          "optional": true,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Toast the bread until golden.",
+        "In a small bowl, mash the avocado with the lemon juice, leaving it a little chunky.",
+        "Spread the avocado on the toast. Drizzle each slice with about 1 tsp olive oil.",
+        "Sprinkle with salt, pepper and red pepper flakes if you like. Eat right away."
+      ],
+      "safety_note": "",
+      "derived_tags": {
+        "allergens": [
+          "wheat"
+        ],
+        "vegetarian": true,
+        "vegan": true,
+        "gluten_free": false
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "The Forked Spoon",
+          "title": "Avocado Toast Recipe",
+          "url": "https://theforkedspoon.com/wprm_print/avocado-toast-recipe",
+          "method_match": "Amounts match: 2 slices bread, 1 large avocado, 1 tsp lemon juice, 2 tsp olive oil, salt, pepper and red pepper flakes.",
+          "amounts_match": true
+        },
+        {
+          "source": "Budget Bytes",
+          "title": "Avocado Toast",
+          "url": "https://www.budgetbytes.com/avocado-toast/",
+          "method_match": "Same 1 avocado mashed with about 1 tsp lemon juice, salt and pepper, topped with red pepper flakes."
+        },
+        {
+          "source": "Food Network (Colombe Jacobsen)",
+          "title": "Mashed Avocado Toasts",
+          "url": "https://www.foodnetwork.com/recipes/mashed-avocado-toasts-recipe-2009592",
+          "method_match": "Same mash-with-lemon method, finished with olive oil and red pepper flakes."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "basic_crepes",
+      "title": "Basic Crepes",
+      "servings": 4,
+      "prep_min": 5,
+      "cook_min": 20,
+      "inactive_min": 0,
+      "difficulty": "Medium",
+      "meal": "Breakfast",
+      "equipment": [
+        "stovetop",
+        "nonstick skillet"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "all_purpose_flour",
+          "qty": 1,
+          "unit": "cup",
+          "prep": "",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "eggs",
+          "qty": 2,
+          "unit": "whole",
+          "prep": "",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "milk",
+          "qty": 0.5,
+          "unit": "cup",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "butter",
+          "qty": 3,
+          "unit": "tbsp",
+          "prep": "2 tbsp melted for the batter, about 1 tbsp for the pan",
+          "optional": false,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Whisk the flour and eggs together in a large bowl.",
+        "Gradually whisk in the milk and 1/2 cup water until smooth.",
+        "Add the salt and 2 tbsp melted butter and beat until the batter is smooth and thin.",
+        "Heat a nonstick skillet over medium heat and brush it lightly with butter. Pour in about 1/4 cup batter and tilt the pan so it coats the bottom in a thin layer.",
+        "Cook about 2 minutes until the bottom is light brown, flip with a spatula, and cook 1 minute more. Repeat with the rest of the batter, buttering the pan as needed."
+      ],
+      "safety_note": "",
+      "derived_tags": {
+        "allergens": [
+          "egg",
+          "milk",
+          "wheat"
+        ],
+        "vegetarian": true,
+        "vegan": false,
+        "gluten_free": false
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "Australian Eggs",
+          "title": "Basic Crepes",
+          "url": "https://www.australianeggs.org.au/recipes-and-cooking/basic-crepes",
+          "method_match": "Amounts match: 1 cup flour, 2 eggs, 1/2 cup milk, 1/2 cup water, 1/4 tsp salt, 2 tbsp melted butter, plus butter for the pan.",
+          "amounts_match": true
+        },
+        {
+          "source": "Food Network (Anne Burrell)",
+          "title": "Crepes",
+          "url": "https://www.foodnetwork.com/recipes/anne-burrell/crepes-3866571",
+          "method_match": "Same 1 cup flour, 2 eggs, melted butter and 1/2 cup water batter."
+        },
+        {
+          "source": "Tasting Table",
+          "title": "Easy Crepes Recipe",
+          "url": "https://www.tastingtable.com/937817/easy-crepes-recipe",
+          "method_match": "Same 1 cup flour, 2 eggs, milk and water batter cooked thin in a buttered pan."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "chicken_fajitas",
+      "title": "Weeknight Chicken Fajitas",
+      "servings": 4,
+      "prep_min": 10,
+      "cook_min": 15,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Dinner",
+      "equipment": [
+        "stovetop",
+        "large skillet",
+        "meat thermometer"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "chicken_breast",
+          "qty": 0.875,
+          "unit": "lb",
+          "prep": "2 breasts (6-8 oz each), sliced thin",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "chili_powder",
+          "qty": 1,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "ground_cumin",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "vegetable_oil",
+          "qty": 4,
+          "unit": "tbsp",
+          "prep": "divided",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "bell_pepper",
+          "qty": 1,
+          "unit": "whole",
+          "prep": "red, sliced thin",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "yellow_onion",
+          "qty": 1,
+          "unit": "whole",
+          "prep": "halved and sliced thin",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "fresh_cilantro",
+          "qty": 2,
+          "unit": "tbsp",
+          "prep": "chopped",
+          "optional": true,
+          "core": false
+        },
+        {
+          "ingredient_id": "lime",
+          "qty": 0.5,
+          "unit": "whole",
+          "prep": "juiced (4 tsp)",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "flour_tortillas",
+          "qty": 8,
+          "unit": "whole",
+          "prep": "8-inch, warmed",
+          "optional": false,
+          "core": true
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Mix the chili powder, cumin, salt and pepper. Pat the chicken dry and toss it with the spice mix.",
+        "Heat 2 tbsp of the oil in a large skillet over medium-high heat until shimmering. Cook the chicken in a single layer, stirring once or twice, 4 to 6 minutes until browned and 165°F inside. Move it to a plate.",
+        "Add the remaining 2 tbsp oil, the bell pepper and the onion. Cook 5 to 7 minutes, stirring, until softened and browned at the edges.",
+        "Return the chicken to the pan, stir in the lime juice and cilantro, and serve in the warm tortillas."
+      ],
+      "safety_note": "Chicken must reach 165 F (74 C) inside (USDA). Wash hands, boards and knives after touching raw chicken, and keep it away from ready-to-eat food.",
+      "derived_tags": {
+        "allergens": [
+          "wheat"
+        ],
+        "vegetarian": false,
+        "vegan": false,
+        "gluten_free": false
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "America's Test Kitchen",
+          "title": "Weeknight Skillet Chicken Fajitas",
+          "url": "https://www.americastestkitchen.com/recipes/7603-weeknight-skillet-chicken-fajitas",
+          "method_match": "Amounts match: 1 tsp chili powder, 1/2 tsp cumin, 1/2 tsp salt, 1/4 tsp pepper, 2 breasts, 1/4 cup oil, 1 red bell pepper, 1 onion, 2 tbsp cilantro, 4 tsp lime juice, 8 flour tortillas.",
+          "amounts_match": true
+        },
+        {
+          "source": "Le Crème de la Crumb",
+          "title": "Chicken Fajitas Skillet",
+          "url": "https://www.lecremedelacrumb.com/chicken-fajitas-skillet",
+          "method_match": "Same one-skillet method with chili powder and cumin, finished with lime."
+        },
+        {
+          "source": "Budget Bytes",
+          "title": "Stovetop Chicken Fajitas",
+          "url": "https://www.budgetbytes.com/stovetop-chicken-fajitas/",
+          "method_match": "Same thin-sliced chicken breast, peppers and onion in one skillet."
+        },
+        {
+          "source": "USDA FSIS",
+          "title": "Safe Minimum Internal Temperature Chart",
+          "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+          "method_match": "Source for the safe minimum internal temperature."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "sloppy_joes",
+      "title": "Sloppy Joes",
+      "servings": 6,
+      "prep_min": 10,
+      "cook_min": 20,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Dinner",
+      "equipment": [
+        "stovetop",
+        "large skillet",
+        "meat thermometer"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "ground_beef",
+          "qty": 1,
+          "unit": "lb",
+          "prep": "lean",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "yellow_onion",
+          "qty": 0.5,
+          "unit": "whole",
+          "prep": "chopped (about 1/3 cup)",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "bell_pepper",
+          "qty": 0.5,
+          "unit": "whole",
+          "prep": "red, chopped (about 1/3 cup)",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "garlic",
+          "qty": 2,
+          "unit": "clove",
+          "prep": "minced (about 1 tsp)",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "ketchup",
+          "qty": 12,
+          "unit": "tbsp",
+          "prep": "3/4 cup",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "brown_sugar",
+          "qty": 1,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "yellow_mustard",
+          "qty": 1,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "worcestershire_sauce",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "to taste",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 1,
+          "unit": "pinch",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "hamburger_buns",
+          "qty": 6,
+          "unit": "whole",
+          "prep": "toasted",
+          "optional": false,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Brown the ground beef with the onion, bell pepper and garlic in a large skillet over medium-high heat, breaking the meat up, until no pink remains and it reaches 160°F. Drain off the fat.",
+        "Stir in the ketchup, brown sugar, mustard, Worcestershire and a splash of water. Season with salt and pepper.",
+        "Cover and simmer on low 10 to 15 minutes, stirring now and then, until thick.",
+        "Spoon onto the toasted buns."
+      ],
+      "safety_note": "Ground beef must reach 160 F (71 C) inside (USDA); color alone is not a reliable sign it is done. Wash hands and surfaces after handling raw meat. Contains fish (anchovies in Worcestershire sauce).",
+      "derived_tags": {
+        "allergens": [
+          "fish",
+          "wheat"
+        ],
+        "vegetarian": false,
+        "vegan": false,
+        "gluten_free": false
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "I Heart Naptime",
+          "title": "Easy Homemade Sloppy Joes",
+          "url": "https://www.iheartnaptime.net/wprm_print/easy-homemade-sloppy-joes",
+          "method_match": "Amounts match: 1 lb lean beef, 1/3 cup each onion and red bell pepper, 1 tsp garlic, 3/4 cup ketchup, 1 tbsp brown sugar, 1 tsp mustard, 1/2 tsp Worcestershire; covered 10-15 minutes.",
+          "amounts_match": true
+        },
+        {
+          "source": "Culinary Hill",
+          "title": "The Best Sloppy Joes",
+          "url": "https://www.culinaryhill.com/the-best-sloppy-joes-2/",
+          "method_match": "Same browned beef in a ketchup, brown sugar, Worcestershire and mustard sauce."
+        },
+        {
+          "source": "Food Network Kitchen",
+          "title": "The Best Sloppy Joes",
+          "url": "https://www.foodnetwork.com/recipes/food-network-kitchen/the-best-sloppy-joes-7263253",
+          "method_match": "Same beef, bell pepper and garlic simmered with ketchup, brown sugar, Worcestershire and mustard."
+        },
+        {
+          "source": "USDA FSIS",
+          "title": "Safe Minimum Internal Temperature Chart",
+          "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+          "method_match": "Source for the safe minimum internal temperature."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "tuna_salad_sandwich",
+      "title": "Tuna Salad Sandwiches",
+      "servings": 4,
+      "prep_min": 15,
+      "cook_min": 0,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Lunch",
+      "equipment": [
+        "mixing bowls"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "canned_tuna",
+          "qty": 2,
+          "unit": "can (5-6 oz)",
+          "prep": "packed in water, drained",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "celery",
+          "qty": 1,
+          "unit": "stalk",
+          "prep": "chopped (about 1/2 cup)",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "yellow_onion",
+          "qty": 0.25,
+          "unit": "whole",
+          "prep": "chopped (about 1/4 cup)",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "mayonnaise",
+          "qty": 8,
+          "unit": "tbsp",
+          "prep": "1/2 cup",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "lemon",
+          "qty": 0.125,
+          "unit": "whole",
+          "prep": "juiced (1 tsp)",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "sandwich_bread",
+          "qty": 8,
+          "unit": "slice",
+          "prep": "",
+          "optional": false,
+          "core": true
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Drain the tuna well and flake it into a medium bowl with a fork.",
+        "Add the celery, onion, mayonnaise, lemon juice, salt and pepper and mix until combined.",
+        "Spread the tuna salad on 4 slices of bread and top with the other 4."
+      ],
+      "safety_note": "Keep tuna salad refrigerated and don't leave it out more than 2 hours. Contains fish and egg (mayonnaise).",
+      "derived_tags": {
+        "allergens": [
+          "egg",
+          "fish",
+          "wheat"
+        ],
+        "vegetarian": false,
+        "vegan": false,
+        "gluten_free": false
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "Betty Crocker",
+          "title": "Tuna Salad Sandwiches",
+          "url": "https://bettycrocker.com/recipes/tuna-salad-sandwiches/1516cf19-d7c2-44ea-8698-5e9f3c5aed4d",
+          "method_match": "Amounts match: 2 cans tuna, 1/2 cup celery, 1/4 cup onion, 1/2 cup mayonnaise, 1 tsp lemon juice, 1/4 tsp each salt and pepper, 8 slices bread.",
+          "amounts_match": true
+        },
+        {
+          "source": "Mayo Clinic",
+          "title": "Tuna salad sandwiches",
+          "url": "https://mayoclinic.org/healthy-lifestyle/recipes/tuna-salad-sandwiches/rcp-20049843",
+          "method_match": "Same 2 cans tuna, 1/2 cup celery and 1 tsp lemon juice mixed with mayonnaise."
+        },
+        {
+          "source": "America's Test Kitchen (Cook's Country)",
+          "title": "Classic Tuna Salad",
+          "url": "https://www.americastestkitchen.com/cookscountry/recipes/8311-classic-tuna-salad",
+          "method_match": "Same drained tuna, mayonnaise, celery, onion and lemon juice."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "garlic_butter_shrimp",
+      "title": "Garlic Butter Shrimp",
+      "servings": 4,
+      "prep_min": 10,
+      "cook_min": 8,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Dinner",
+      "equipment": [
+        "stovetop",
+        "large skillet"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "shrimp",
+          "qty": 1,
+          "unit": "lb",
+          "prep": "16-20 count, peeled and deveined",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "butter",
+          "qty": 5,
+          "unit": "tbsp",
+          "prep": "divided",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "garlic",
+          "qty": 4,
+          "unit": "clove",
+          "prep": "finely minced",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "lemon",
+          "qty": 0.5,
+          "unit": "whole",
+          "prep": "2 tsp juice plus 1 tsp zest",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "red_pepper_flakes",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "",
+          "optional": true,
+          "core": false
+        },
+        {
+          "ingredient_id": "fresh_parsley",
+          "qty": 1,
+          "unit": "tbsp",
+          "prep": "chopped",
+          "optional": true,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Pat the shrimp dry with paper towels.",
+        "Melt 2 tbsp of the butter in a large skillet over medium-high heat. Add the shrimp in a single layer and cook 1 to 2 minutes per side, until the flesh is pearly and opaque. Move them to a plate.",
+        "Turn the heat to medium, melt the remaining 3 tbsp butter, and cook the garlic 30 to 60 seconds until fragrant.",
+        "Return the shrimp to the pan and toss. Off the heat, add the lemon juice and zest, salt, pepper and red pepper flakes. Sprinkle with parsley and serve."
+      ],
+      "safety_note": "Cook shrimp until the flesh is pearly and opaque (USDA / FoodSafety.gov). Contains shellfish.",
+      "derived_tags": {
+        "allergens": [
+          "milk",
+          "shellfish"
+        ],
+        "vegetarian": false,
+        "vegan": false,
+        "gluten_free": true
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "Evolving Table",
+          "title": "Garlic Butter Shrimp",
+          "url": "https://www.evolvingtable.com/wprm_print/garlic-butter-shrimp-recipe",
+          "method_match": "Amounts match: 1 lb shrimp, 5 tbsp butter divided, 4 garlic cloves, 2 tsp lemon juice, 1 tsp zest, 1/2 tsp salt, 1/4 tsp pepper, optional red pepper flakes and parsley.",
+          "amounts_match": true
+        },
+        {
+          "source": "Taste of Home",
+          "title": "Garlic Butter Shrimp",
+          "url": "https://www.tasteofhome.com/recipes/garlic-butter-shrimp",
+          "method_match": "Same 1 lb shrimp cooked in butter with garlic, finished with lemon juice."
+        },
+        {
+          "source": "Jo Cooks",
+          "title": "Garlic Butter Shrimp",
+          "url": "https://www.jocooks.com/recipes/garlic-butter-shrimp/",
+          "method_match": "Same method: sear shrimp, add garlic and remaining butter, finish with lemon and parsley."
+        },
+        {
+          "source": "FoodSafety.gov",
+          "title": "Safe Minimum Internal Temperatures",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "method_match": "Source for fish (145 F) and shrimp (pearly and opaque) doneness."
+        }
+      ],
+      "added_on": "2026-12-03",
+      "verification": {
+        "status": "verified",
+        "automated_checks_passed": true,
+        "method_cross_referenced": true,
+        "test_cooked": false,
+        "test_cooked_on": null,
+        "note": "Verified = passed automated checks and matched published versions. Test-cooked is tracked separately: true only when a person cooked it as written."
+      }
+    },
+    {
+      "id": "baked_salmon",
+      "title": "Lemon Garlic Baked Salmon",
+      "servings": 4,
+      "prep_min": 10,
+      "cook_min": 15,
+      "inactive_min": 0,
+      "difficulty": "Easy",
+      "meal": "Dinner",
+      "equipment": [
+        "oven",
+        "sheet pan",
+        "parchment paper",
+        "meat thermometer"
+      ],
+      "ingredients": [
+        {
+          "ingredient_id": "salmon",
+          "qty": 1.5,
+          "unit": "lb",
+          "prep": "4 fillets, 6 oz each",
+          "optional": false,
+          "core": true
+        },
+        {
+          "ingredient_id": "olive_oil",
+          "qty": 1,
+          "unit": "tbsp",
+          "prep": "",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "salt",
+          "qty": 0.5,
+          "unit": "tsp",
+          "prep": "to taste",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "black_pepper",
+          "qty": 0.25,
+          "unit": "tsp",
+          "prep": "to taste",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "garlic",
+          "qty": 2,
+          "unit": "clove",
+          "prep": "minced",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "dried_oregano",
+          "qty": 1,
+          "unit": "tsp",
+          "prep": "or another dried herb",
+          "optional": false,
+          "core": false
+        },
+        {
+          "ingredient_id": "lemon",
+          "qty": 1,
+          "unit": "whole",
+          "prep": "",
+          "optional": false,
+          "core": false
+        }
+      ],
+      "no_swaps": [],
+      "steps": [
+        "Heat the oven to 425°F and line a sheet pan with parchment paper.",
+        "Pat the salmon dry, set it on the pan and season with salt and pepper.",
+        "Stir the olive oil, garlic, oregano and the juice of half the lemon together. Brush it over the tops and sides of the salmon.",
+        "Slice the rest of the lemon thinly and lay a slice on each fillet.",
+        "Bake 12 to 15 minutes, until the thickest part reaches 145°F and flakes easily with a fork."
+      ],
+      "safety_note": "Fish should reach 145 F (63 C) inside, or cook until the flesh is no longer translucent and flakes easily with a fork (USDA / FoodSafety.gov). Contains fish.",
+      "derived_tags": {
+        "allergens": [
+          "fish"
+        ],
+        "vegetarian": false,
+        "vegan": false,
+        "gluten_free": true
+      },
+      "optional_ingredients_add_allergens": [],
+      "references": [
+        {
+          "source": "Northwestern Medicine",
+          "title": "Simple Baked Salmon",
+          "url": "https://www.nm.org/-/media/northwestern/resources/classes-and-events/leishman/northwestern-medicine-simple-baked-salmon.pdf",
+          "method_match": "Amounts match: four 6-oz fillets, 1 tbsp olive oil, 2 garlic cloves, 1 tsp dried herbs (oregano listed as an option), 1 lemon; 425 F until 145 F.",
+          "amounts_match": true
+        },
+        {
+          "source": "Tasting Table",
+          "title": "Lemon-Garlic Baked Salmon",
+          "url": "https://tastingtable.com/971125/lemon-garlic-baked-salmon-recipe",
+          "method_match": "Same olive oil, garlic, salt and pepper, baked until the salmon reaches 145 F."
+        },
+        {
+          "source": "Sally's Baking Addiction",
+          "title": "Quick & Easy Baked Lemon Garlic Salmon",
+          "url": "https://sallysbakingaddiction.com/baked-lemon-salmon/print/146178/",
+          "method_match": "Same lemon-garlic-oil coating on fillets on a lined sheet pan in a hot oven."
+        },
+        {
+          "source": "FoodSafety.gov",
+          "title": "Safe Minimum Internal Temperatures",
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "method_match": "Source for fish (145 F) and shrimp (pearly and opaque) doneness."
+        }
+      ],
+      "added_on": "2026-12-03",
       "verification": {
         "status": "verified",
         "automated_checks_passed": true,

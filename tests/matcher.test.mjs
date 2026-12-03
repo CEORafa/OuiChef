@@ -78,3 +78,38 @@ test("gluten-free hides regular oats", () => {
 test("vinegar is recognized as white vinegar", () => {
   assert.deepEqual(run(["vinegar"]).unrecognized, []);
 });
+
+// --- Step 21 batch
+test("dorm microwave kitchen: mug eggs, microwave potato and mug brownie are all makeable", () => {
+  const now = ids(run(["eggs", "milk", "potatoes", "oats", "cheddar", "cocoa", "flour", "sugar", "vanilla", "cinnamon"]).canMake);
+  for (const id of ["microwave_mug_eggs", "microwave_baked_potato", "mug_brownie", "microwave_oatmeal"]) {
+    assert.ok(now.includes(id), `${id} should be makeable`);
+  }
+});
+
+test("a fish allergy hides tuna, salmon and Worcestershire dishes", () => {
+  const res = run(["canned tuna", "salmon", "ground beef", "ketchup", "worcestershire", "mayo", "bread", "garlic", "lemon"], { excludeAllergens: ["fish"] });
+  assert.ok(!all(res).some((id) => ["tuna_salad_sandwich", "baked_salmon", "sloppy_joes"].includes(id)));
+});
+
+test("a shellfish allergy hides shrimp; sesame hides hummus", () => {
+  assert.ok(!all(run(["shrimp", "butter", "garlic", "lemon"], { excludeAllergens: ["shellfish"] })).includes("garlic_butter_shrimp"));
+  assert.ok(!all(run(["chickpeas", "tahini", "lemon", "garlic"], { excludeAllergens: ["sesame"] })).includes("classic_hummus"));
+});
+
+test("vegan with chickpeas and tomato sauce finds the chickpea curry", () => {
+  assert.ok(all(run(["chickpeas", "tomato sauce", "curry powder", "onion", "garlic"], { diet: { vegan: true } })).includes("chickpea_curry"));
+});
+
+test("Worcestershire makes sloppy joes non-vegetarian even without the beef counted", () => {
+  const seedR = seed.recipes.find((r) => r.id === "sloppy_joes");
+  assert.equal(seedR.derived_tags.vegetarian, false);
+  assert.ok(seedR.derived_tags.allergens.includes("fish"));
+});
+
+test("no lime -> fajitas still work with a lemon swap", () => {
+  const res = run(["chicken breast", "bell pepper", "onion", "tortillas", "lemon", "chili powder", "cumin"]);
+  const f = [...res.canMake, ...res.almost].find((r) => r.id === "chicken_fajitas");
+  assert.ok(f, "fajitas should be suggested");
+  assert.ok(f.swaps.some((s) => s.instead === "Lime" && s.use === "Lemon"));
+});

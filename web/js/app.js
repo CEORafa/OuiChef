@@ -16,6 +16,7 @@ const SAMPLES = {
   "Pasta night": ["spaghetti", "olive oil", "garlic", "red pepper flakes", "canned tomatoes", "onion"],
   "No butter": ["eggs", "bread", "mozzarella", "flour", "milk", "baking powder", "sugar"],
   "Chicken + potatoes": ["chicken thighs", "potatoes", "lemon"],
+  "Dorm microwave": ["eggs", "milk", "potatoes", "oats", "cheddar", "cocoa", "flour", "sugar", "vanilla", "cinnamon"],
 };
 const DIETS = [["vegetarian", "Vegetarian"], ["vegan", "Vegan"], ["gluten_free", "Gluten-free"]];
 // Time ranges come from the recipe data's quartiles (prep + cook, hands-off time not counted):
@@ -25,7 +26,9 @@ SEED.recipes.forEach((r) => r.equipment.forEach((e) => {
   if (!EQUIPMENT_NEEDS[e.toLowerCase()] && !BASICS.includes(e.toLowerCase())) console.warn("Unmapped equipment:", e, "in", r.title);
 }));
 // True when the only cooking gear picked is gear no recipe uses yet, so the empty state can say so.
-function onlyNewGear() { return state.gear.length > 0 && state.gear.every((g) => g === "microwave" || g === "air_fryer"); }
+// Gear nobody's recipe uses yet, so the empty state can say so instead of implying the user did something wrong.
+const GEAR_IN_USE = new Set(SEED.recipes.flatMap((r) => r.equipment.flatMap((e) => (EQUIPMENT_NEEDS[e.toLowerCase()] || []).flat())));
+function onlyUnusedGear() { return state.gear.length > 0 && state.gear.every((g) => !GEAR_IN_USE.has(g)); }
 function gearOK(recipeId) {
   if (!state.gear.length) return true;  // nothing picked yet = no gear filter
   const have = new Set(state.gear);
@@ -56,7 +59,8 @@ function diffDots(id) {
   const d = DIFF[id];
   return `<span class="diff" role="img" aria-label="Difficulty ${d.score} out of 5, ${DIFF_LABELS[d.score]}">${"<i class=on></i>".repeat(d.score)}${"<i></i>".repeat(5 - d.score)}<b>${DIFF_LABELS[d.score]}</b></span>`;
 }
-const ALLERGENS = [["milk", "Dairy"], ["egg", "Eggs"], ["wheat", "Wheat"], ["soy", "Soy"], ["peanut", "Peanuts"]];
+const ALLERGENS = [["milk", "Dairy"], ["egg", "Eggs"], ["wheat", "Wheat"], ["soy", "Soy"], ["peanut", "Peanuts"],
+  ["fish", "Fish"], ["shellfish", "Shellfish"], ["sesame", "Sesame"]];
 
 // Where choices are kept depends on who's using the app:
 //   guest   -> this browser tab only (sessionStorage); gone when the tab closes
@@ -255,7 +259,7 @@ function renderView() {
   $("view").innerHTML = `
     <div><div class="section-head"><h2>Make it now</h2><span class="count">${canMake.length} ${canMake.length === 1 ? "recipe" : "recipes"}</span></div>
       ${canMake.length ? `<div class="grid">${canMake.map((r) => card(r, "ready")).join("")}</div>`
-        : `<div class="none">${state.time || state.gear.length ? `Nothing fits your time and gear filters yet.${onlyNewGear() ? " None of our recipes use a microwave or air fryer yet." : ""} Loosen a filter, or` : "Nothing you can make with exactly this yet. Check “Almost there” or"} add a few more items.</div>`}</div>
+        : `<div class="none">${state.time || state.gear.length ? `Nothing fits your time and gear filters yet.${onlyUnusedGear() ? " None of our recipes use that gear yet." : ""} Loosen a filter, or` : "Nothing you can make with exactly this yet. Check “Almost there” or"} add a few more items.</div>`}</div>
     <div><div class="section-head"><h2>Almost there</h2><span class="count">missing 1 or 2 things</span></div>
       ${almost.length ? `<div class="grid">${almost.map((r) => card(r, "almost")).join("")}</div>`
         : `<div class="none">No near-misses${state.time || state.gear.length ? " with these filters" : ""} right now.</div>`}</div>`;

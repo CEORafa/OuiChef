@@ -15,12 +15,12 @@ Tell it what's in your kitchen and it shows the recipes you can make right now, 
 
 ## The recipe database
 
-50 recipes, built from 57 master ingredients, in `web/data/recipes.json`.
+76 recipes, built from 80 master ingredients, in `web/data/recipes.json`.
 
 | Term | Meaning |
 |---|---|
 | **Verified** | Passed every automated check and was cross-checked against 2–3 published versions, with amounts matched to a named reference. Steps are written in our own words. |
-| **Test-cooked** | A person cooked it exactly as written. Tracked separately from verified. 10 of 50 so far. |
+| **Test-cooked** | A person cooked it exactly as written. Tracked separately from verified. 10 of 76 so far. |
 | **Draft** | Fails at least one check. Not shown as verified. |
 
 Diet and allergen tags are **derived by rule** from the ingredient table, never guessed per recipe. Ingredients that are safe only in a certified form (oats, soy sauce, chicken broth for gluten) are flagged by default. A recipe lifts the flag only by saying "certified gluten-free" on that ingredient.
@@ -71,20 +71,25 @@ supabase/
   schema.sql          tables, row-level security, delete-my-account function
 scripts/
   check-recipes.mjs   automated checks every recipe must pass
+  derive-tags.mjs     fills in diet/allergen tags from the ingredient table
+  lib/tags.mjs        the tagging rules (incl. certified gluten-free forms)
+  batches/            each recipe batch, with its sources
 tests/
   matcher.test.mjs    sample-fridge tests for the matcher
 ```
 
-## Adding a recipe
+## Adding recipes
 
-1. Add it to `web/data/recipes.json` with `verification.status: "draft"` and `test_cooked: false`.
-2. Compare it against at least two published versions, add them to `references`, and match the amounts to one of them. Write the steps in your own words.
-3. Run `npm test`. Fix anything that fails.
-4. Only then set the status to `verified`. Set `test_cooked: true` only after cooking it as written.
+New recipes are added in batches under `scripts/batches/` (see `2026-12-03.py` for the format).
+
+1. Compare each recipe against 2–3 published versions. Mark the one whose quantities you matched with `amounts_match: true` and start its note with "Amounts match:". Write the steps in your own words.
+2. Add any new ingredients with their allergens, animal-product and gluten flags. Diet and allergen tags are never typed by hand.
+3. Run the batch, then `node scripts/derive-tags.mjs` to fill in the tags from the ingredient table.
+4. Run `npm test`. A recipe that fails any check goes back to `draft`.
+5. Set `test_cooked: true` only after a person has cooked it exactly as written.
 
 ## Roadmap
 
 - Sign in with Google
 - Explore tab ("You may like")
-- More recipes, starting with microwave and air-fryer dishes
 - Installable app (PWA), then app-store versions
