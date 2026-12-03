@@ -2,6 +2,7 @@
 import { matchRecipes } from "./matcher.js";
 import { GEAR, EQUIPMENT_NEEDS, BASICS } from "./gear.js";
 import * as account from "./account.js";
+import { recommend, fitsDiet, MEALS } from "./explore.js";
 import { renderGate, openGate, closeGate, renderAccountButton } from "./gate.js";
 
 const SEED = await (await fetch("data/recipes.json")).json();
@@ -167,7 +168,7 @@ function timeText(r, rec) {
   return `${r.totalMinutes} min${rec.inactive_min ? ` + ${rec.inactive_min >= 60 ? Math.round(rec.inactive_min / 60) + " hr" : rec.inactive_min + " min"} hands-off` : ""}`;
 }
 
-function card(r, kind) {
+function card(r, kind, reason) {
   const rec = RECIPES[r.id];
   const fav = state.favs.includes(r.id);
   const missing = r.missing.length ? `<div class="line-missing">+ Need: ${r.missing.map(esc).join(", ")}</div>` : "";
@@ -190,8 +191,9 @@ function card(r, kind) {
     <button class="open" data-open="${r.id}">
       ${photo(rec, true)}
       <div class="body">
+        ${reason ? `<div class="reason">${esc(reason)}</div>` : ""}
         <h3>${esc(r.title)}</h3>
-        <div class="meta">${timeText(r, rec)} · ${r.usesFromPantry} of yours</div>
+        <div class="meta">${timeText(r, rec)}${r.usesFromPantry ? ` · ${r.usesFromPantry} of yours` : ""}</div>
         ${diffDots(r.id)}
         ${swaps}${missing}
         ${pills ? `<div class="pills">${pills}</div>` : ""}
@@ -200,14 +202,48 @@ function card(r, kind) {
   </article>`;
 }
 
+// Explore shows every recipe, so cards there only use the pantry info when the matcher has it.
+function exploreItem(id) {
+  const m = state.all.find((r) => r.id === id);
+  const rec = RECIPES[id];
+  return { id, title: rec.title, totalMinutes: rec.prep_min + rec.cook_min, usesFromPantry: m ? m.usesFromPantry : 0,
+    swaps: [], missing: [], verified: rec.verification.test_cooked };
+}
+function renderExplore() {
+  const safe = { diet: state.diet, avoid: state.avoid };
+  const pantryUse = Object.fromEntries(state.all.map((r) => [r.id, r.usesFromPantry]));
+  const picks = recommend(SEED, { favs: state.favs, pantryUse, ...safe });
+  const pool = SEED.recipes.filter((r) => fitsDiet(r, safe));
+  const quick = pool.filter((r) => r.prep_min + r.cook_min < 15 && !picks.some((p) => p.id === r.id)).slice(0, 4);
+  const meal = state.exploreMeal || "All";
+  const browse = pool.filter((r) => meal === "All" || r.meal === meal)
+    .sort((a, b) => (b.verification.test_cooked - a.verification.test_cooked) || a.title.localeCompare(b.title));
+  const filtered = Object.values(state.diet).some(Boolean) || state.avoid.length;
+  const grid = (list) => `<div class="grid">${list.join("")}</div>`;
+  const mealCount = (m) => pool.filter((r) => m === "All" || r.meal === m).length;
+  $("view").innerHTML = `
+    <div><div class="section-head"><h2>You may like</h2><span class="count">${state.favs.length ? "based on what you saved" : "save a few recipes to sharpen these"}</span></div>
+      ${picks.length ? grid(picks.map((p) => card(exploreItem(p.id), "ready", p.reason))) : `<div class="none">Nothing new fits your diet and allergen settings yet.</div>`}</div>
+    ${quick.length ? `<div><div class="section-head"><h2>Quick wins</h2><span class="count">under 15 min</span></div>
+      ${grid(quick.map((r) => card(exploreItem(r.id), "ready")))}</div>` : ""}
+    <div><div class="section-head"><h2>Browse all</h2><span class="count">${browse.length} ${browse.length === 1 ? "recipe" : "recipes"}</span></div>
+      <div class="toggles meal-chips" role="group" aria-label="Meal">${["All", ...MEALS].filter((m) => mealCount(m)).map((m) =>
+        `<button class="toggle" data-meal="${m}" aria-pressed="${m === meal}">${m === "Side" ? "Sides" : m === "Dessert" ? "Desserts" : m} <span class="n">${mealCount(m)}</span></button>`).join("")}</div>
+      ${browse.length ? grid(browse.map((r) => card(exploreItem(r.id), "ready"))) : `<div class="none">No ${meal.toLowerCase()} recipes fit your settings.</div>`}</div>
+    ${filtered ? `<p class="explore-note">Only showing recipes that fit your diet and allergen settings.</p>` : ""}`;
+}
+
 function renderView() {
   $("tab-results").setAttribute("aria-selected", state.tab === "results");
+  $("tab-explore").setAttribute("aria-selected", state.tab === "explore");
   $("tab-favs").setAttribute("aria-selected", state.tab === "favs");
   const { canMake, almost } = state.result;
   $("ready-count").textContent = canMake.length; $("ready-count").hidden = !canMake.length;
   $("hero").innerHTML = state.tab === "favs" ? "Your<br><em>saved recipes.</em>"
+    : state.tab === "explore" ? "Find your<br><em>next favorite.</em>"
     : canMake.length ? "Dinner's<br><em>already here.</em>"
     : almost.length ? "You're<br><em>almost there.</em>" : "What's in<br><em>your kitchen?</em>";
+  if (state.tab === "explore") return renderExplore();
   if (state.tab === "favs") {
     const all = Object.fromEntries(state.all.map((r) => [r.id, r]));
     const list = state.favs.map((id) => all[id] || placeholder(id));
@@ -306,6 +342,8 @@ document.addEventListener("click", (e) => {
   else if (t.id === "close") { closeRecipe(); }
   else if (t.id === "tab-results") { state.tab = "results"; renderView(); }
   else if (t.id === "tab-favs") { state.tab = "favs"; renderView(); }
+  else if (t.id === "tab-explore") { state.tab = "explore"; renderView(); }
+  else if (t.dataset.meal) { state.exploreMeal = t.dataset.meal; renderView(); }
   else if (t.id === "acct") { openGate(account.mode() === "user" ? "account" : "welcome"); }
 });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeRecipe(); });
