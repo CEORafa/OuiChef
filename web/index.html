@@ -10,13 +10,15 @@
 <meta name="description" content="Tell Oui Chef! what's in your kitchen and see recipes you can make now.">
 <meta name="theme-color" content="#2F5A1E">
 <link rel="stylesheet" href="styles.css">
+<script src="vendor/supabase.js" defer></script>
 <script type="module" src="js/app.js"></script>
 </head>
 <body>
 <header>
   <h1 class="logo">Oui Chef<span>!</span></h1>
   <p>Don't know what to eat? Tell us what's in your kitchen.</p>
-  <span class="proto-tag" id="proto-count">Prototype</span>
+  <span class="proto-tag" id="proto-count">Beta</span>
+  <button class="acct" id="acct" type="button">Log in</button>
 </header>
 
 <main>
@@ -66,9 +68,13 @@
 
 <footer>
   Allergen and diet labels are generated from ingredient data and may not reflect specific brands. Always check product labels if you have a food allergy. Every recipe is checked against published versions. Recipes marked "Test-cooked" were also cooked as written by us; the rest have not been test-cooked yet.
+  <br><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a>
 </footer>
 
 <div class="scrim" id="scrim"></div>
+<div class="gate" id="gate" aria-hidden="true">
+  <div class="gate-card" id="gate-card" role="dialog" aria-modal="true" aria-labelledby="gate-title"></div>
+</div>
 <aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title"></aside>
 
 </body>

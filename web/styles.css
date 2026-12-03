@@ -141,3 +141,41 @@ ol.steps li::marker { font-weight: 800; color: var(--accent); }
 
 footer { max-width: 1200px; margin: 0 auto; padding: 16px 24px 30px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
 @media (max-width: 820px) { .hero, .panel, .results { grid-column: 1; grid-row: auto; } }
+
+/* --- Accounts (Step 19) --- */
+.proto-tag { margin-left: auto; }
+.acct { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 6px 14px 6px 6px; border: 1.5px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--accent); font-weight: 600; }
+.acct .acct-label { padding-left: 8px; }
+.acct .acct-dot + .acct-label { padding-left: 0; }
+.acct-dot { width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font-weight: 800; }
+@media (max-width: 820px) { .acct .acct-dot + .acct-label { display: none; } .acct:has(.acct-dot) { padding: 4px; } }
+
+.gate { position: fixed; inset: 0; z-index: 10; display: none; align-items: center; justify-content: center; padding: 16px; background: rgba(16, 38, 10, 0.55); }
+.gate.on { display: flex; }
+.gate-card { position: relative; width: min(420px, 100%); max-height: calc(100dvh - 32px); overflow-y: auto; background: var(--surface); border-radius: 20px; padding: 28px 24px 24px; box-shadow: var(--shadow); }
+.gate-card h2 { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+.gate-logo { font-family: var(--font-logo); font-size: 34px; color: var(--accent); margin: 0 0 6px; }
+.gate-logo span { color: var(--orange); }
+.gate-sub { color: var(--muted); margin: 0 0 18px; }
+.gate-fine { color: var(--muted); font-size: 13px; text-align: center; margin: 12px 0 0; }
+.gate-actions { display: grid; gap: 10px; }
+.gate-actions .btn { width: 100%; }
+.gate-link { background: none; border: 0; color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; padding: 8px; }
+.gate-row { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 4px; margin: 10px 0 0; }
+.gate-back { position: absolute; top: 10px; left: 10px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: transparent; color: var(--muted); font-size: 22px; }
+.gate-back + h2 { margin-top: 18px; }
+#gate-form { display: grid; gap: 14px; }
+#gate-form label, .gate-danger label { display: grid; gap: 6px; font-weight: 600; font-size: 15px; }
+#gate-form input:not([type="checkbox"]), .gate-danger input { min-height: 44px; padding: 10px 12px; border: 1.5px solid var(--line); border-radius: 10px; font: inherit; color: var(--ink); background: var(--surface); }
+#gate-form .btn { width: 100%; }
+.gate-hint { font-weight: 400; color: var(--muted); font-size: 13px; }
+.gate-check { grid-template-columns: 24px 1fr !important; align-items: start; font-weight: 400 !important; }
+.gate-check input { width: 20px; height: 20px; margin: 2px 0 0; accent-color: var(--accent); }
+.gate-error { color: var(--danger); margin: 0; min-height: 1.2em; font-size: 14px; }
+.gate-error:empty { min-height: 0; }
+.gate-notice { background: var(--soft); border-radius: 10px; padding: 10px 12px; margin: 0 0 12px; }
+.gate-danger { margin-top: 20px; border-top: 1px solid var(--line); padding-top: 12px; }
+.gate-danger summary { cursor: pointer; color: var(--danger); font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.gate-danger > * + * { margin-top: 10px; }
+.btn.danger { background: var(--danger); width: 100%; }
+@media (max-width: 820px) { .acct-guest { display: none; } header { flex-wrap: nowrap; } .proto-tag { white-space: nowrap; } }

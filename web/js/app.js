@@ -1,6 +1,8 @@
 // Oui Chef! web app. Loads the recipe database, runs the matcher, renders the UI.
 import { matchRecipes } from "./matcher.js";
 import { GEAR, EQUIPMENT_NEEDS, BASICS } from "./gear.js";
+import * as account from "./account.js";
+import { renderGate, openGate, closeGate, renderAccountButton } from "./gate.js";
 
 const SEED = await (await fetch("data/recipes.json")).json();
 
@@ -55,21 +57,46 @@ function diffDots(id) {
 }
 const ALLERGENS = [["milk", "Dairy"], ["egg", "Eggs"], ["wheat", "Wheat"], ["soy", "Soy"], ["peanut", "Peanuts"]];
 
-const store = {
-  get(k, d) { try { const v = localStorage.getItem("ouichef:" + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
-  set(k, v) { try { localStorage.setItem("ouichef:" + k, JSON.stringify(v)); } catch (e) {} },
+// Where choices are kept depends on who's using the app:
+//   guest   -> this browser tab only (sessionStorage); gone when the tab closes
+//   user    -> their account in Supabase (see account.js)
+//   no choice yet -> nothing is kept
+const guestStore = {
+  get(k, d) { try { const v = sessionStorage.getItem("ouichef:" + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+  set(k, v) { try { sessionStorage.setItem("ouichef:" + k, JSON.stringify(v)); } catch (e) {} },
+  clear() { try { Object.keys(sessionStorage).filter((k) => k.startsWith("ouichef:") && k !== "ouichef:mode").forEach((k) => sessionStorage.removeItem(k)); } catch (e) {} },
 };
+// The prototype kept choices in localStorage forever. Guests shouldn't be remembered, so clear that out.
+try { Object.keys(localStorage).filter((k) => k.startsWith("ouichef:")).forEach((k) => localStorage.removeItem(k)); } catch (e) {}
+
+const DEFAULTS = () => ({ items: SAMPLES["Leftover rice"].slice(), diet: {}, avoid: [], time: null, gear: [], favs: [] });
 
 const state = {
-  items: store.get("items", SAMPLES["Leftover rice"]),
-  diet: store.get("diet", {}),
-  avoid: store.get("avoid", []),
-  time: store.get("time", null),
-  gear: store.get("gear", []),
-  favs: store.get("favs", []),
+  ...DEFAULTS(),
   tab: "results",
   result: null,
 };
+
+function loadGuest() {
+  const d = DEFAULTS();
+  for (const k of Object.keys(d)) state[k] = guestStore.get(k, d[k]);
+}
+async function loadUser() {
+  const guestFavs = state.favs.slice();
+  try {
+    const data = await account.loadData();
+    const d = DEFAULTS();
+    state.items = data.hasPrefs && Array.isArray(data.items) ? data.items : (state.items.length ? state.items : d.items);
+    if (data.hasPrefs) Object.assign(state, { diet: data.diet, avoid: data.avoid, time: data.time, gear: data.gear });
+    // Keep anything they saved as a guest this visit.
+    const extra = guestFavs.filter((id) => !data.favs.includes(id) && RECIPES[id]);
+    if (extra.length) await account.mergeSaves(extra);
+    state.favs = data.favs.concat(extra).filter((id) => RECIPES[id]);
+    guestStore.clear();
+  } catch (e) {
+    console.warn("Couldn't load your account data:", e.message);
+  }
+}
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -89,8 +116,9 @@ function fmtAmount(i) {
 }
 
 function save() {
-  store.set("items", state.items); store.set("diet", state.diet);
-  store.set("avoid", state.avoid); store.set("time", state.time); store.set("gear", state.gear); store.set("favs", state.favs);
+  const m = account.mode();
+  if (m === "guest") ["items", "diet", "avoid", "time", "gear", "favs"].forEach((k) => guestStore.set(k, state[k]));
+  else if (m === "user") account.savePrefs(state);
 }
 
 function run() {
@@ -245,7 +273,9 @@ function openRecipe(id) {
 function closeRecipe() { $("sheet").classList.remove("on"); $("scrim").classList.remove("on"); }
 
 function toggleFav(id) {
-  state.favs = state.favs.includes(id) ? state.favs.filter((x) => x !== id) : state.favs.concat(id);
+  const on = !state.favs.includes(id);
+  state.favs = on ? state.favs.concat(id) : state.favs.filter((x) => x !== id);
+  account.setSaved(id, on);
   run();
   if ($("sheet").classList.contains("on")) openRecipe(id);
 }
@@ -276,9 +306,35 @@ document.addEventListener("click", (e) => {
   else if (t.id === "close") { closeRecipe(); }
   else if (t.id === "tab-results") { state.tab = "results"; renderView(); }
   else if (t.id === "tab-favs") { state.tab = "favs"; renderView(); }
+  else if (t.id === "acct") { openGate(account.mode() === "user" ? "account" : "welcome"); }
 });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeRecipe(); });
 
-run();
+try { $("proto-count").textContent = `Beta · ${SEED.recipes.length} recipes`; } catch (e) {}
 
-try { document.getElementById("proto-count").textContent = `Prototype · ${SEED.recipes.length} recipes`; } catch (e) {}
+// --- accounts
+let loadedUid = null;
+async function applyMode() {
+  const m = account.mode();
+  loadedUid = account.user()?.id || null;
+  if (m === "user") await loadUser();
+  else if (m === "guest") loadGuest();
+  renderAccountButton();
+  run();
+}
+
+renderGate.hooks = {
+  // Called by the gate after someone picks guest, logs in, or logs out.
+  async changed() { await applyMode(); },
+  resetLocal() { Object.assign(state, DEFAULTS()); guestStore.clear(); },
+};
+
+await account.init();
+await applyMode();
+if (!account.mode()) openGate("welcome");
+account.onChange(async (event) => {
+  if (event === "PASSWORD_RECOVERY") openGate("newpass");
+  // SIGNED_IN also fires when a tab regains focus; only reload when it's a different person.
+  else if (event === "SIGNED_IN" && account.user()?.id !== loadedUid) { closeGate(); await applyMode(); }
+});
+
